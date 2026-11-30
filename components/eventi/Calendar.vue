@@ -4,6 +4,8 @@ import { ref, computed, watch } from "vue";
 const currentDate = ref(new Date());
 const currentMonth = ref(new Date().getMonth());
 const currentYear = ref(new Date().getFullYear());
+const availableYears = [2025, 2026, 2027];
+const isYearModalOpen = ref(false);
 
 // API call to fetch events
 const { pending, data: events, error, refresh } = await useFetch(getApiUrl, {
@@ -111,6 +113,11 @@ function closeModal() {
   selectedDay.value = null;
   selectedDayEvents.value = [];
 }
+
+function selectYear(year) {
+  currentYear.value = year;
+  isYearModalOpen.value = false;
+}
 </script>
 
 <template>
@@ -129,7 +136,16 @@ function closeModal() {
                     </option>
                   </template>
                 </select>
-                <h2 class="card-title"> {{ currentYear }}</h2>
+                <h2 class="card-title">
+                  <button
+                    type="button"
+                    class="btn btn-ghost btn-sm"
+                    aria-label="Scegli l'anno"
+                    @click="isYearModalOpen = true"
+                  >
+                    {{ currentYear }}
+                  </button>
+                </h2>
               </div>
               <div class="grid grid-cols-7 text-center gap-1 sm:gap-2 my-4 text-xs sm:text-base">
                 <template v-for="(d, i) in weekDays" :key="i">
@@ -162,6 +178,31 @@ function closeModal() {
           </div>
         </div>
       </div>
+
+      <!-- Modal for selecting the calendar year -->
+      <dialog :class="['modal modal-bottom sm:modal-middle', { 'modal-open': isYearModalOpen }]">
+        <div class="modal-box">
+          <h3 class="font-bold text-lg mb-4">Scegli l'anno</h3>
+          <div class="flex justify-center gap-2">
+            <button
+              v-for="year in availableYears"
+              :key="year"
+              type="button"
+              :class="['btn', { 'btn-primary': currentYear === year }]"
+              :aria-pressed="currentYear === year"
+              @click="selectYear(year)"
+            >
+              {{ year }}
+            </button>
+          </div>
+          <div class="modal-action">
+            <button type="button" class="btn btn-ghost" @click="isYearModalOpen = false">Chiudi</button>
+          </div>
+        </div>
+        <form method="dialog" class="modal-backdrop" @submit.prevent="isYearModalOpen = false">
+          <button type="button" @click="isYearModalOpen = false">close</button>
+        </form>
+      </dialog>
 
       <!-- Modal for multiple events -->
       <dialog :class="['modal modal-bottom sm:modal-middle', { 'modal-open': isModalOpen }]">
