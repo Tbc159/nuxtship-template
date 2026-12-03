@@ -23,9 +23,7 @@ const error = ref(null);
 
 // Funzione per effettuare una singola chiamata API
 const fetchChunk = async (nodeIds) => {
-  const url = `https://overpass-api.de/api/interpreter?data=[out:json];node(id:${nodeIds.join(
-    ","
-  )});out;`;
+  const url = useOverpass(`node(id:${nodeIds.join(",")})`, { out: "out;" });
   try {
     const response = await useFetch(url, {
       server: false,

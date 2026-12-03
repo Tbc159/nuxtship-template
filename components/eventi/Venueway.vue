@@ -1,7 +1,7 @@
 <script setup>
 const props = defineProps(["idwayosm"]);
 
-const url_api = `https://overpass-api.de/api/interpreter?data=[out:json];way(id:${props.idwayosm});out meta;`;
+const url_api = useOverpass(`way(id:${props.idwayosm})`, { out: "out meta;" });
 
 const { pending, data, error } = await useLazyFetch(url_api, {
   lazy: true,

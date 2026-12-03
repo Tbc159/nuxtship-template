@@ -2,7 +2,10 @@
 const props = defineProps(["brandwikidata"]);
 const brandwikidata = props.brandwikidata;
 
-const url_api = `https://overpass-api.de/api/interpreter?data=[out:json][timeout:60];area(id:3600365331)-%3E.searchArea;(node[%22brand:wikidata%22=%22${brandwikidata}%22](area.searchArea);way[%22brand:wikidata%22=%22${brandwikidata}%22](area.searchArea););out%20meta;`;
+const url_api = useOverpass(
+  `area(id:3600365331)->.searchArea;(node["brand:wikidata"="${brandwikidata}"](area.searchArea);way["brand:wikidata"="${brandwikidata}"](area.searchArea);)`,
+  { timeout: 60, out: "out meta;" },
+);
 
 const { pending, data, error } = await useLazyFetch(url_api, {
   lazy: true,
