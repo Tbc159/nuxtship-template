@@ -1,7 +1,7 @@
 <script setup>
 const props = defineProps(["idnodosm"]);
 
-const url_api = `https://overpass-api.de/api/interpreter?data=[out:json];node(id:${props.idnodosm});out meta;`;
+const url_api = useOverpass(`node(id:${props.idnodosm})`, { out: "out meta;" });
 
 const { pending, data, error } = await useLazyFetch(url_api, {
   lazy: true,

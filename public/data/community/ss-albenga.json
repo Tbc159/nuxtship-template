@@ -7,7 +7,7 @@
     "idlocalita": "albenga",
     "telegram_weburl": "https://web.telegram.org/a/#-1001936842828",
     "telegram_app": "https://t.me/SatoshiSpritzAlbenga",
-    "telegram_members": 58.0,
+    "telegram_members": 56.0,
     "network": "satoshispritz",
     "poi": [
         {
@@ -502,22 +502,23 @@
             "id": 2342850707,
             "lat": 43.8716526,
             "lon": 8.0015354,
-            "timestamp": "2025-01-25T16:56:42Z",
-            "version": 6,
-            "changeset": 161753795,
+            "timestamp": "2026-05-20T07:02:13Z",
+            "version": 7,
+            "changeset": 182911951,
             "user": "LucianoC63",
             "uid": 20673751,
             "tags": {
-                "addr:city": "Imperia",
-                "addr:postcode": "18100",
-                "addr:street": "Via Tommaso Littardi",
                 "amenity": "fuel",
                 "brand": "Tamoil",
                 "brand:wikidata": "Q706793",
+                "contact:city": "Imperia",
+                "contact:postcode": "18100",
+                "contact:street": "Via Tommaso Littardi",
+                "fuel:biodiesel": "yes",
                 "fuel:diesel": "yes",
                 "fuel:octane_95": "yes",
                 "name": "Tamoil",
-                "operator": "Stazione di Servizio Tamoil",
+                "operator": "R.E.M. S.N.C. di Elena Rita & C.",
                 "ref:mise": "51601",
                 "source": "MISE - Ministero Sviluppo Economico"
             }
@@ -661,34 +662,6 @@
                 "name": "Carrefour",
                 "opening_hours": "24/7",
                 "shop": "supermarket"
-            }
-        },
-        {
-            "type": "node",
-            "id": 3265478461,
-            "lat": 44.2662214,
-            "lon": 8.4322836,
-            "timestamp": "2025-09-28T20:05:43Z",
-            "version": 10,
-            "changeset": 172583018,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "tags": {
-                "addr:city": "Vado Ligure",
-                "addr:country": "IT",
-                "addr:housenumber": "1",
-                "addr:postcode": "17047",
-                "addr:street": "Via Montegrappa",
-                "brand": "Trony",
-                "brand:wikidata": "Q3999692",
-                "brand:wikipedia": "it:Trony",
-                "disused:shop": "electronics",
-                "level": "1",
-                "name": "Trony",
-                "opening_hours": "Mo-Su 09:30-19:30; PH closed",
-                "operator": "Trony",
-                "shop": "electronics",
-                "website": "https://www.trony.it/"
             }
         },
         {
