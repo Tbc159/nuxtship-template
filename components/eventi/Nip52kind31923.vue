@@ -19,9 +19,9 @@ export default {
 				<span>njump</span>
 			</button>
 		</NuxtLink>
-		<NuxtLink :to="`https://nostr.com/${kind31923}`" target="_blank">
+		<NuxtLink :to="`https://nostr.at/${kind31923}`" target="_blank">
 			<button class="btn btn-primary py-4 m-2">
-				<span>nostr.com</span>
+				<span>nostr.at</span>
 			</button>
 		</NuxtLink>
 <!-- 		<NuxtLink :to="`https://meetstr.com/event/${kind31923}`" target="_blank">

@@ -415,7 +415,7 @@ const social = [
   {
     nome: "nostr",
     icona: "game-icons:ostrich",
-    url: "https://nostr.com/",
+    url: "https://nostr.at/",
   },
   {
     nome: "telegram",
