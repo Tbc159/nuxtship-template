@@ -7,33 +7,9 @@
     "idlocalita": "reggio_emilia",
     "telegram_weburl": "https://web.telegram.org/a/#-1001569629484",
     "telegram_app": "https://t.me/SatoshiSpritzReggioEmilia",
-    "telegram_members": 173.0,
+    "telegram_members": 171.0,
     "network": "satoshispritz",
     "poi": [
-        {
-            "type": "node",
-            "id": 227728049,
-            "lat": 44.5993099,
-            "lon": 10.6840404,
-            "timestamp": "2025-09-30T20:13:21Z",
-            "version": 10,
-            "changeset": 172677752,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "tags": {
-                "addr:city": "Scandiano",
-                "addr:housenumber": "58",
-                "addr:postcode": "42019",
-                "addr:street": "Viale Giuseppe Mazzini",
-                "amenity": "fuel",
-                "brand": "Q8",
-                "brand:wikidata": "Q1634762",
-                "brand:wikipedia": "en:Kuwait Petroleum Corporation",
-                "name": "Q8",
-                "operator": "Servizi & Gestioni Italia S.R.L.",
-                "ref:mise": "11799"
-            }
-        },
         {
             "type": "node",
             "id": 227820579,
@@ -64,13 +40,13 @@
         {
             "type": "node",
             "id": 228266588,
-            "lat": 44.4248062,
-            "lon": 10.978388,
-            "timestamp": "2025-10-04T08:56:15Z",
-            "version": 8,
-            "changeset": 172821602,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 44.4247561,
+            "lon": 10.9785709,
+            "timestamp": "2026-11-02T10:25:25Z",
+            "version": 10,
+            "changeset": 191359325,
+            "user": "Federico Silvio",
+            "uid": 412293,
             "tags": {
                 "addr:city": "Guiglia",
                 "addr:postcode": "41052",
@@ -78,6 +54,7 @@
                 "amenity": "fuel",
                 "brand": "Tamoil",
                 "brand:wikidata": "Q706793",
+                "compressed_air": "no",
                 "fixme": "name",
                 "name": "Tamoil",
                 "operator": "Masetti Paola",
@@ -106,35 +83,6 @@
                 "name": "Tamoil",
                 "operator": "Carburanti 3.0 S.R.L.",
                 "ref:mise": "36000"
-            }
-        },
-        {
-            "type": "node",
-            "id": 228272095,
-            "lat": 44.559629,
-            "lon": 10.801788,
-            "timestamp": "2025-10-04T08:58:20Z",
-            "version": 8,
-            "changeset": 172821673,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "tags": {
-                "addr:city": "Sassuolo",
-                "addr:housenumber": "503",
-                "addr:postcode": "41049",
-                "addr:street": "Via Radici in Piano",
-                "amenity": "fuel",
-                "brand": "Q8",
-                "brand:wikidata": "Q1634762",
-                "brand:wikipedia": "en:Kuwait Petroleum Corporation",
-                "fuel:GTL_diesel": "yes",
-                "fuel:diesel": "yes",
-                "fuel:lpg": "yes",
-                "fuel:octane_95": "yes",
-                "name": "Q8",
-                "operator": "Servizi & Gestioni Italia S.R.L.",
-                "ref:mise": "6528",
-                "source": "MISE - Ministero Sviluppo Economico"
             }
         },
         {
@@ -189,58 +137,6 @@
                 "ref:mise": "30918",
                 "self_service": "yes",
                 "source": "MISE - Ministero Sviluppo Economico",
-                "wheelchair": "yes"
-            }
-        },
-        {
-            "type": "node",
-            "id": 362497485,
-            "lat": 44.6305606,
-            "lon": 11.1926698,
-            "timestamp": "2024-12-30T22:36:50Z",
-            "version": 8,
-            "changeset": 160812902,
-            "user": "mpbin",
-            "uid": 21850090,
-            "tags": {
-                "addr:city": "San Giovanni in Persiceto",
-                "addr:housenumber": "110",
-                "addr:postcode": "40017",
-                "addr:street": "Via Bologna",
-                "brand": "Conad",
-                "brand:wikidata": "Q639075",
-                "brand:wikipedia": "it:Conad",
-                "contact:phone": "+39 051 825990",
-                "name": "Conad",
-                "operator": "Conad",
-                "shop": "supermarket",
-                "source": "ds4273",
-                "wheelchair": "yes"
-            }
-        },
-        {
-            "type": "node",
-            "id": 362497608,
-            "lat": 44.6407127,
-            "lon": 11.1885049,
-            "timestamp": "2024-10-31T15:52:27Z",
-            "version": 9,
-            "changeset": 158587547,
-            "user": "Zio Pino",
-            "uid": 511708,
-            "tags": {
-                "addr:city": "San Giovanni in Persiceto",
-                "addr:housenumber": "21",
-                "addr:postcode": "40017",
-                "addr:street": "Circonvallazione Dante Alighieri",
-                "branch": "San Giovanni in Persiceto",
-                "brand": "Conad City",
-                "brand:wikidata": "Q57543102",
-                "contact:phone": "+39 051 6871082",
-                "name": "Conad City",
-                "operator": "Conad",
-                "shop": "supermarket",
-                "source": "ds4273",
                 "wheelchair": "yes"
             }
         },
@@ -729,31 +625,6 @@
                 "brand:wikidata": "Q639075",
                 "name": "Conad",
                 "operator": "Conad Centro Nord Soc.Coop",
-                "shop": "supermarket"
-            }
-        },
-        {
-            "type": "node",
-            "id": 4166949791,
-            "lat": 44.7084079,
-            "lon": 10.600361,
-            "timestamp": "2025-05-04T01:40:54Z",
-            "version": 6,
-            "changeset": 165781682,
-            "user": "pincopallino16",
-            "uid": 22860347,
-            "tags": {
-                "addr:city": "Reggio nell'Emilia",
-                "addr:country": "IT",
-                "addr:housenumber": "72b",
-                "addr:street": "Via Fratelli Cervi",
-                "brand": "Conad",
-                "brand:wikidata": "Q639075",
-                "name": "Conad",
-                "operator": "CONAD Soc. Coop.",
-                "payment:cash": "yes",
-                "payment:credit_cards": "yes",
-                "payment:debit_cards": "yes",
                 "shop": "supermarket"
             }
         },
@@ -1609,6 +1480,40 @@
         },
         {
             "type": "node",
+            "id": 4712482636,
+            "lat": 44.6475861,
+            "lon": 10.8991975,
+            "timestamp": "2026-07-26T16:48:32Z",
+            "version": 4,
+            "changeset": 186411504,
+            "user": "Comino",
+            "uid": 6794624,
+            "tags": {
+                "addr:city": "Modena",
+                "addr:country": "IT",
+                "addr:housenumber": "91/b",
+                "addr:postcode": "41126",
+                "addr:street": "Via Leopoldo Nobili",
+                "addr:suburb": "San Faustino-Madonnina-Quattro Ville",
+                "check_date": "2026-07-26",
+                "check_date:currency:XBT": "2026-07-26",
+                "contact:facebook": "farmaveg",
+                "contact:instagram": "parafarmacia.boccolari",
+                "currency:XBT": "yes",
+                "email": "info@farmaveg.com",
+                "name": "Parafarmacia Dott. Boccolari",
+                "opening_hours": "Mo-Sa 09:00-13:00, 15:30-20:00",
+                "payment:lightning": "yes",
+                "payment:lightning_contactless": "no",
+                "payment:onchain": "no",
+                "phone": "+39 338 6530536",
+                "shop": "chemist",
+                "source": "dati.emilia-romagna.it",
+                "website": "https://www.farmaveg.com/"
+            }
+        },
+        {
+            "type": "node",
             "id": 4712517936,
             "lat": 44.6459162,
             "lon": 10.9272444,
@@ -1755,6 +1660,62 @@
                 "opening_hours": "Mo-Sa 09:30-19:30; Su 10:00-19:30",
                 "shop": "cosmetics",
                 "website": "https://www.lasaponaria.it/"
+            }
+        },
+        {
+            "type": "node",
+            "id": 4712519299,
+            "lat": 44.6458619,
+            "lon": 10.9276067,
+            "timestamp": "2026-10-22T10:00:07Z",
+            "version": 6,
+            "changeset": 190874715,
+            "user": "apmechev",
+            "uid": 10655232,
+            "tags": {
+                "addr:city": "Modena",
+                "addr:country": "IT",
+                "addr:housenumber": "94",
+                "addr:postcode": "41121",
+                "addr:street": "Via Emilia Centro",
+                "addr:suburb": "Centro Storico",
+                "brand": "Kasanova",
+                "brand:wikidata": "Q116214505",
+                "name": "Kasanova",
+                "shop": "houseware",
+                "source": "dati.emilia-romagna.it",
+                "website": "https://www.kasanova.com/it/"
+            }
+        },
+        {
+            "type": "node",
+            "id": 4754944363,
+            "lat": 44.7945588,
+            "lon": 10.3097375,
+            "timestamp": "2026-12-12T18:40:04Z",
+            "version": 2,
+            "changeset": 193206807,
+            "user": "Comino",
+            "uid": 6794624,
+            "tags": {
+                "addr:city": "Parma",
+                "addr:housenumber": "9a",
+                "addr:postcode": "43125",
+                "addr:street": "Via Ippolito Nievo",
+                "check_date": "2026-12-12",
+                "check_date:currency:XBT": "2026-12-12",
+                "contact:facebook": "pelledorsa",
+                "contact:instagram": "pelledorsa_handmade",
+                "currency:XBT": "yes",
+                "email": "hello@pelledorsa.com",
+                "name": "Pelledorsa",
+                "opening_hours": "Mo-Fr 09:00-13:00,14:00-18:00",
+                "payment:lightning": "yes",
+                "payment:lightning_contactless": "no",
+                "payment:onchain": "yes",
+                "phone": "+39 05211 999573",
+                "shop": "leather",
+                "website": "https://www.pelledorsa.com/"
             }
         },
         {
@@ -2864,29 +2825,6 @@
         },
         {
             "type": "node",
-            "id": 7515321915,
-            "lat": 44.70763,
-            "lon": 11.2315,
-            "timestamp": "2021-07-15T19:57:04Z",
-            "version": 3,
-            "changeset": 108071501,
-            "user": "ivanbranco",
-            "uid": 11220113,
-            "tags": {
-                "addr:city": "San Giovanni in Persiceto",
-                "addr:housenumber": "3",
-                "addr:postcode": "40017",
-                "addr:street": "Piazza delle Poste",
-                "brand": "Conad City",
-                "brand:wikidata": "Q57543102",
-                "contact:phone": "+39 051 6824526",
-                "name": "Conad City",
-                "shop": "supermarket",
-                "source": "ds4273"
-            }
-        },
-        {
-            "type": "node",
             "id": 7566526786,
             "lat": 44.8169721,
             "lon": 10.2591257,
@@ -3043,6 +2981,23 @@
                 "clothes": "underwear",
                 "name": "Intimissimi",
                 "shop": "clothes"
+            }
+        },
+        {
+            "type": "node",
+            "id": 8395348117,
+            "lat": 44.6410108,
+            "lon": 10.8958372,
+            "timestamp": "2026-08-14T05:54:46Z",
+            "version": 2,
+            "changeset": 187422786,
+            "user": "Susymala",
+            "uid": 14777719,
+            "tags": {
+                "brand": "Conad",
+                "brand:wikidata": "Q639075",
+                "name": "Conad",
+                "shop": "supermarket"
             }
         },
         {
@@ -3379,11 +3334,11 @@
             "id": 10012224228,
             "lat": 44.8066474,
             "lon": 10.3280412,
-            "timestamp": "2025-10-19T07:59:01Z",
-            "version": 3,
-            "changeset": 173478452,
-            "user": "Danysan95",
-            "uid": 4425563,
+            "timestamp": "2026-10-08T20:08:40Z",
+            "version": 4,
+            "changeset": 190220614,
+            "user": "Qwave",
+            "uid": 55912,
             "tags": {
                 "addr:city": "Parma",
                 "addr:housenumber": "5",
@@ -3391,9 +3346,13 @@
                 "branch": "PARMA VIA VERDI",
                 "brand": "Esselunga",
                 "brand:wikidata": "Q1059636",
-                "check_date": "2025-10-19",
+                "check_date": "2026-10-08",
                 "name": "Esselunga",
-                "shop": "supermarket"
+                "payment:cash": "yes",
+                "payment:credit_cards": "yes",
+                "payment:debit_cards": "yes",
+                "shop": "supermarket",
+                "wheelchair": "yes"
             }
         },
         {
@@ -3401,11 +3360,11 @@
             "id": 10661986526,
             "lat": 44.66928,
             "lon": 10.7403141,
-            "timestamp": "2023-02-15T14:20:08Z",
-            "version": 1,
-            "changeset": 132584333,
-            "user": "BSN21M",
-            "uid": 17441326,
+            "timestamp": "2026-08-25T22:38:50Z",
+            "version": 2,
+            "changeset": 188014919,
+            "user": "ivanbranco",
+            "uid": 11220113,
             "tags": {
                 "addr:city": "Reggio Emilia",
                 "addr:postcode": "42122",
@@ -3415,7 +3374,7 @@
                 "currency:XBT": "yes",
                 "email": "dario_rota@yahoo.com",
                 "name": "Cantina Rota",
-                "opening_hours": "Mo-Fr 8:00-18:00",
+                "opening_hours": "Mo-Fr 08:00-18:00",
                 "payment:lightning": "no",
                 "payment:lightning_contactless": "no",
                 "payment:onchain": "yes",
@@ -3525,25 +3484,29 @@
             "id": 11384696081,
             "lat": 44.7054455,
             "lon": 10.6116509,
-            "timestamp": "2024-10-30T19:11:53Z",
-            "version": 2,
-            "changeset": 158555912,
-            "user": "mpbin",
-            "uid": 21850090,
+            "timestamp": "2026-11-18T02:04:25Z",
+            "version": 4,
+            "changeset": 192106435,
+            "user": "Omnific",
+            "uid": 1408522,
             "tags": {
                 "addr:city": "Reggio nell'Emilia",
                 "addr:housenumber": "17/a",
                 "addr:postcode": "42124",
                 "addr:street": "Via Fratelli Cervi",
                 "amenity": "pub",
-                "check_date": "2023-11-29",
-                "contact:facebook": "https://www.facebook.com/ghigiuristopub/",
+                "check_date": "2026-11-15",
+                "check_date:currency:XBT": "2026-11-15",
+                "contact:facebook": "ghigiuristopub",
+                "contact:instagram": "ghigiuristopub",
                 "cuisine": "burger;pinsa",
                 "currency:XBT": "yes",
                 "email": "graziano-valentina@hotmail.it",
                 "mobile": "+39 348 876 6518",
                 "name": "Birreria Ghigiu Risto Pub",
+                "opening_hours": "Mo 12:00-14:15, Tu-Fr 12:00-14:15,19:00-01:00; Sa 19:00-01:00; Su 19:00-00:00",
                 "payment:lightning": "yes",
+                "payment:lightning_contactless": "no",
                 "payment:onchain": "yes",
                 "phone": "+39 0522 303884",
                 "website": "https://www.ghigiuristopub.it/"
@@ -3645,6 +3608,23 @@
                 "clothes": "underwear;swimwear",
                 "name": "Tezenis",
                 "shop": "clothes"
+            }
+        },
+        {
+            "type": "node",
+            "id": 11528147009,
+            "lat": 44.698458,
+            "lon": 10.6319294,
+            "timestamp": "2026-12-07T15:25:10Z",
+            "version": 2,
+            "changeset": 192969679,
+            "user": "DnaX",
+            "uid": 69259,
+            "tags": {
+                "brand": "L'Erbolario",
+                "brand:wikidata": "Q116304294",
+                "name": "L'Erbolario",
+                "shop": "herbalist"
             }
         },
         {
@@ -4403,11 +4383,11 @@
             "id": 12386393427,
             "lat": 44.7937344,
             "lon": 10.3575051,
-            "timestamp": "2025-05-22T12:33:35Z",
-            "version": 2,
-            "changeset": 166611274,
-            "user": "olgia",
-            "uid": 216179,
+            "timestamp": "2026-11-23T18:06:14Z",
+            "version": 3,
+            "changeset": 192367956,
+            "user": "Senihtu",
+            "uid": 18511019,
             "tags": {
                 "addr:city": "Parma",
                 "addr:housenumber": "230/A",
@@ -4416,7 +4396,7 @@
                 "brand": "Esselunga",
                 "brand:wikidata": "Q1059636",
                 "name": "Esselunga",
-                "opening_hours": "Mo-Sa 07:30-21:00 Su 08:00-20:00",
+                "opening_hours": "Mo-Sa 07:30-21:00, Su 08:00-20:00",
                 "shop": "supermarket",
                 "website": "https://www.esselunga.it/it-it/negozi/negozio.esselunga-della-via-emilia-parma.pae.html"
             }
@@ -4566,15 +4546,17 @@
             "id": 13418472937,
             "lat": 44.8092461,
             "lon": 10.3181423,
-            "timestamp": "2025-12-30T16:27:51Z",
-            "version": 1,
-            "changeset": 176636846,
-            "user": "ziomio",
-            "uid": 21389832,
+            "timestamp": "2026-07-28T11:30:22Z",
+            "version": 2,
+            "changeset": 186513643,
+            "user": "jjjjokest4r",
+            "uid": 24346916,
             "tags": {
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
+                "level": "0",
                 "name": "Conad",
+                "opening_hours": "Mo-Sa 08:30-20:30; Su 09:00-19:30",
                 "shop": "supermarket"
             }
         },
@@ -4630,6 +4612,65 @@
             }
         },
         {
+            "type": "node",
+            "id": 14030741691,
+            "lat": 44.6981192,
+            "lon": 10.6344845,
+            "timestamp": "2026-07-21T09:37:00Z",
+            "version": 1,
+            "changeset": 186104929,
+            "user": "PaoloRE1981",
+            "uid": 821025,
+            "tags": {
+                "brand": "MediaWorld",
+                "brand:wikidata": "Q2381223",
+                "name": "MediaWorld",
+                "shop": "electronics"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14030741692,
+            "lat": 44.6978198,
+            "lon": 10.6343638,
+            "timestamp": "2026-07-21T09:37:00Z",
+            "version": 1,
+            "changeset": 186104929,
+            "user": "PaoloRE1981",
+            "uid": 821025,
+            "tags": {
+                "brand": "OVS",
+                "brand:wikidata": "Q2042514",
+                "name": "OVS",
+                "shop": "clothes"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14201569857,
+            "lat": 44.6528718,
+            "lon": 10.9428361,
+            "timestamp": "2026-09-20T15:49:08Z",
+            "version": 1,
+            "changeset": 189304497,
+            "user": "jakp3",
+            "uid": 1178459,
+            "tags": {
+                "addr:city": "Modena",
+                "addr:housenumber": "386",
+                "addr:postcode": "41122",
+                "addr:street": "Via Ciro Menotti",
+                "amenity": "fuel",
+                "brand": "Tamoil",
+                "brand:wikidata": "Q706793",
+                "fuel:diesel": "yes",
+                "fuel:octane_80": "yes",
+                "name": "Tamoil",
+                "opening_hours": "24/7",
+                "self_service": "yes"
+            }
+        },
+        {
             "type": "way",
             "id": 75650925,
             "timestamp": "2020-03-14T18:04:28Z",
@@ -4664,11 +4705,11 @@
         {
             "type": "way",
             "id": 115491605,
-            "timestamp": "2025-10-03T08:35:29Z",
-            "version": 5,
-            "changeset": 172778548,
-            "user": "elementare",
-            "uid": 23357195,
+            "timestamp": "2026-09-17T14:15:51Z",
+            "version": 7,
+            "changeset": 189164376,
+            "user": "Senihtu",
+            "uid": 18511019,
             "nodes": [
                 1304678821,
                 11680858883,
@@ -4709,7 +4750,7 @@
                 "brand:wikipedia": "it:Conad",
                 "building": "retail",
                 "name": "Conad",
-                "opening_hours": "Mo-Sat 8:00-20:00 Sun 9:00-13:00",
+                "opening_hours": "Mo-Sa 08:00-20:00, Su 09:00-13:00",
                 "shop": "supermarket",
                 "wheelchair": "yes"
             }
@@ -4916,7 +4957,7 @@
             "timestamp": "2025-07-21T12:59:14Z",
             "version": 6,
             "changeset": 169242913,
-            "user": "Valdag",
+            "user": "user_23115219",
             "uid": 23115219,
             "nodes": [
                 1722329565,
@@ -5127,9 +5168,9 @@
         {
             "type": "way",
             "id": 167125618,
-            "timestamp": "2024-02-09T12:34:53Z",
-            "version": 4,
-            "changeset": 147255111,
+            "timestamp": "2026-08-25T22:38:50Z",
+            "version": 5,
+            "changeset": 188014919,
             "user": "ivanbranco",
             "uid": 11220113,
             "nodes": [
@@ -5150,7 +5191,7 @@
                 "brand:wikidata": "Q639075",
                 "building": "industrial",
                 "name": "Conad",
-                "opening_hours": "Mo-Sa 07:30-19:30; Su 8:30 - 12:30",
+                "opening_hours": "Mo-Sa 07:30-19:30; Su 08:30-12:30",
                 "operator": "Conad",
                 "shop": "supermarket",
                 "source": "Regione Emilia Romagna",
@@ -5486,11 +5527,11 @@
         {
             "type": "way",
             "id": 186271980,
-            "timestamp": "2020-01-16T15:59:35Z",
-            "version": 2,
-            "changeset": 79657370,
-            "user": "ChristianFurgeri",
-            "uid": 10174270,
+            "timestamp": "2026-08-03T07:35:48Z",
+            "version": 3,
+            "changeset": 186853707,
+            "user": "Vixi17",
+            "uid": 23489035,
             "nodes": [
                 1969506485,
                 1969507003,
@@ -5506,7 +5547,6 @@
             "tags": {
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
-                "brand:wikipedia": "it:Conad",
                 "building": "yes",
                 "name": "Conad",
                 "shop": "supermarket",
@@ -5732,15 +5772,23 @@
         {
             "type": "way",
             "id": 345332967,
-            "timestamp": "2023-07-13T14:07:59Z",
-            "version": 4,
-            "changeset": 138466184,
-            "user": "superg00fy",
-            "uid": 16995123,
+            "timestamp": "2026-05-25T19:33:22Z",
+            "version": 5,
+            "changeset": 183174620,
+            "user": "hecktor",
+            "uid": 465052,
             "nodes": [
                 3520193752,
                 3520193529,
                 3520193383,
+                13878523074,
+                13878523075,
+                13878523076,
+                13878523077,
+                13878523072,
+                13878523078,
+                13878523079,
+                13878523073,
                 3520193560,
                 3520193574,
                 3520193722,
@@ -6453,6 +6501,30 @@
                 "level": "0",
                 "name": "Guess",
                 "shop": "clothes"
+            }
+        },
+        {
+            "type": "way",
+            "id": 571467414,
+            "timestamp": "2026-12-07T15:27:39Z",
+            "version": 4,
+            "changeset": 192969794,
+            "user": "DnaX",
+            "uid": 69259,
+            "nodes": [
+                5492169412,
+                5492169753,
+                5492169419,
+                5492169409,
+                5492169412
+            ],
+            "tags": {
+                "brand": "L'Erbolario",
+                "brand:wikidata": "Q116304294",
+                "indoor": "room",
+                "level": "0",
+                "name": "L'Erbolario",
+                "shop": "herbalist"
             }
         },
         {
@@ -7729,6 +7801,33 @@
                 "brand:wikidata": "Q639075",
                 "building": "yes",
                 "name": "Conad",
+                "shop": "supermarket"
+            }
+        },
+        {
+            "type": "way",
+            "id": 1528707854,
+            "timestamp": "2026-06-12T07:57:27Z",
+            "version": 1,
+            "changeset": 184003938,
+            "user": "kl15",
+            "uid": 8460768,
+            "nodes": [
+                13930601718,
+                13930601719,
+                13930601720,
+                13930601721,
+                13930601718
+            ],
+            "tags": {
+                "addr:city": "San Matteo della Decima",
+                "addr:housenumber": "1",
+                "addr:street": "Via Enrico Panzacchi",
+                "brand": "Conad",
+                "brand:wikidata": "Q639075",
+                "building": "yes",
+                "name": "Conad",
+                "phone": "+39 0516827246",
                 "shop": "supermarket"
             }
         },

@@ -58,13 +58,13 @@
         {
             "type": "node",
             "id": 228266588,
-            "lat": 44.4248062,
-            "lon": 10.978388,
-            "timestamp": "2025-10-04T08:56:15Z",
-            "version": 8,
-            "changeset": 172821602,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 44.4247561,
+            "lon": 10.9785709,
+            "timestamp": "2026-06-18T12:22:35Z",
+            "version": 9,
+            "changeset": 184269006,
+            "user": "Federico Silvio",
+            "uid": 412293,
             "tags": {
                 "addr:city": "Guiglia",
                 "addr:postcode": "41052",
@@ -183,58 +183,6 @@
                 "ref:mise": "30918",
                 "self_service": "yes",
                 "source": "MISE - Ministero Sviluppo Economico",
-                "wheelchair": "yes"
-            }
-        },
-        {
-            "type": "node",
-            "id": 362497485,
-            "lat": 44.6305606,
-            "lon": 11.1926698,
-            "timestamp": "2024-12-30T22:36:50Z",
-            "version": 8,
-            "changeset": 160812902,
-            "user": "mpbin",
-            "uid": 21850090,
-            "tags": {
-                "addr:city": "San Giovanni in Persiceto",
-                "addr:housenumber": "110",
-                "addr:postcode": "40017",
-                "addr:street": "Via Bologna",
-                "brand": "Conad",
-                "brand:wikidata": "Q639075",
-                "brand:wikipedia": "it:Conad",
-                "contact:phone": "+39 051 825990",
-                "name": "Conad",
-                "operator": "Conad",
-                "shop": "supermarket",
-                "source": "ds4273",
-                "wheelchair": "yes"
-            }
-        },
-        {
-            "type": "node",
-            "id": 362497608,
-            "lat": 44.6407127,
-            "lon": 11.1885049,
-            "timestamp": "2024-10-31T15:52:27Z",
-            "version": 9,
-            "changeset": 158587547,
-            "user": "Zio Pino",
-            "uid": 511708,
-            "tags": {
-                "addr:city": "San Giovanni in Persiceto",
-                "addr:housenumber": "21",
-                "addr:postcode": "40017",
-                "addr:street": "Circonvallazione Dante Alighieri",
-                "branch": "San Giovanni in Persiceto",
-                "brand": "Conad City",
-                "brand:wikidata": "Q57543102",
-                "contact:phone": "+39 051 6871082",
-                "name": "Conad City",
-                "operator": "Conad",
-                "shop": "supermarket",
-                "source": "ds4273",
                 "wheelchair": "yes"
             }
         },
@@ -1603,6 +1551,40 @@
         },
         {
             "type": "node",
+            "id": 4712482636,
+            "lat": 44.6475861,
+            "lon": 10.8991975,
+            "timestamp": "2026-07-26T16:48:32Z",
+            "version": 4,
+            "changeset": 186411504,
+            "user": "Comino",
+            "uid": 6794624,
+            "tags": {
+                "addr:city": "Modena",
+                "addr:country": "IT",
+                "addr:housenumber": "91/b",
+                "addr:postcode": "41126",
+                "addr:street": "Via Leopoldo Nobili",
+                "addr:suburb": "San Faustino-Madonnina-Quattro Ville",
+                "check_date": "2026-07-26",
+                "check_date:currency:XBT": "2026-07-26",
+                "contact:facebook": "farmaveg",
+                "contact:instagram": "parafarmacia.boccolari",
+                "currency:XBT": "yes",
+                "email": "info@farmaveg.com",
+                "name": "Parafarmacia Dott. Boccolari",
+                "opening_hours": "Mo-Sa 09:00-13:00, 15:30-20:00",
+                "payment:lightning": "yes",
+                "payment:lightning_contactless": "no",
+                "payment:onchain": "no",
+                "phone": "+39 338 6530536",
+                "shop": "chemist",
+                "source": "dati.emilia-romagna.it",
+                "website": "https://www.farmaveg.com/"
+            }
+        },
+        {
+            "type": "node",
             "id": 4712517936,
             "lat": 44.6459162,
             "lon": 10.9272444,
@@ -2854,29 +2836,6 @@
                 "operator": "Coruzzi",
                 "phone": "+39 0521 857202",
                 "shop": "electronics"
-            }
-        },
-        {
-            "type": "node",
-            "id": 7515321915,
-            "lat": 44.70763,
-            "lon": 11.2315,
-            "timestamp": "2021-07-15T19:57:04Z",
-            "version": 3,
-            "changeset": 108071501,
-            "user": "ivanbranco",
-            "uid": 11220113,
-            "tags": {
-                "addr:city": "San Giovanni in Persiceto",
-                "addr:housenumber": "3",
-                "addr:postcode": "40017",
-                "addr:street": "Piazza delle Poste",
-                "brand": "Conad City",
-                "brand:wikidata": "Q57543102",
-                "contact:phone": "+39 051 6824526",
-                "name": "Conad City",
-                "shop": "supermarket",
-                "source": "ds4273"
             }
         },
         {
@@ -4624,6 +4583,40 @@
             }
         },
         {
+            "type": "node",
+            "id": 14030741691,
+            "lat": 44.6981192,
+            "lon": 10.6344845,
+            "timestamp": "2026-07-21T09:37:00Z",
+            "version": 1,
+            "changeset": 186104929,
+            "user": "PaoloRE1981",
+            "uid": 821025,
+            "tags": {
+                "brand": "MediaWorld",
+                "brand:wikidata": "Q2381223",
+                "name": "MediaWorld",
+                "shop": "electronics"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14030741692,
+            "lat": 44.6978198,
+            "lon": 10.6343638,
+            "timestamp": "2026-07-21T09:37:00Z",
+            "version": 1,
+            "changeset": 186104929,
+            "user": "PaoloRE1981",
+            "uid": 821025,
+            "tags": {
+                "brand": "OVS",
+                "brand:wikidata": "Q2042514",
+                "name": "OVS",
+                "shop": "clothes"
+            }
+        },
+        {
             "type": "way",
             "id": 75650925,
             "timestamp": "2020-03-14T18:04:28Z",
@@ -5726,15 +5719,23 @@
         {
             "type": "way",
             "id": 345332967,
-            "timestamp": "2023-07-13T14:07:59Z",
-            "version": 4,
-            "changeset": 138466184,
-            "user": "superg00fy",
-            "uid": 16995123,
+            "timestamp": "2026-05-25T19:33:22Z",
+            "version": 5,
+            "changeset": 183174620,
+            "user": "hecktor",
+            "uid": 465052,
             "nodes": [
                 3520193752,
                 3520193529,
                 3520193383,
+                13878523074,
+                13878523075,
+                13878523076,
+                13878523077,
+                13878523072,
+                13878523078,
+                13878523079,
+                13878523073,
                 3520193560,
                 3520193574,
                 3520193722,
@@ -7723,6 +7724,33 @@
                 "brand:wikidata": "Q639075",
                 "building": "yes",
                 "name": "Conad",
+                "shop": "supermarket"
+            }
+        },
+        {
+            "type": "way",
+            "id": 1528707854,
+            "timestamp": "2026-06-12T07:57:27Z",
+            "version": 1,
+            "changeset": 184003938,
+            "user": "kl15",
+            "uid": 8460768,
+            "nodes": [
+                13930601718,
+                13930601719,
+                13930601720,
+                13930601721,
+                13930601718
+            ],
+            "tags": {
+                "addr:city": "San Matteo della Decima",
+                "addr:housenumber": "1",
+                "addr:street": "Via Enrico Panzacchi",
+                "brand": "Conad",
+                "brand:wikidata": "Q639075",
+                "building": "yes",
+                "name": "Conad",
+                "phone": "+39 0516827246",
                 "shop": "supermarket"
             }
         },

@@ -7,7 +7,7 @@
     "idlocalita": "cuneo",
     "telegram_weburl": "https://web.telegram.org/a/#-1001655456889",
     "telegram_app": "https://t.me/SatoshiSpritzCuneo",
-    "telegram_members": 52.0,
+    "telegram_members": 53.0,
     "network": "satoshispritz",
     "poi": [
         {
@@ -15,20 +15,20 @@
             "id": 226906012,
             "lat": 44.742527,
             "lon": 7.476282,
-            "timestamp": "2025-10-01T06:26:52Z",
-            "version": 10,
-            "changeset": 172689947,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-11-17T14:29:42Z",
+            "version": 11,
+            "changeset": 192082415,
+            "user": "nick1993",
+            "uid": 3335735,
             "tags": {
                 "addr:city": "Carde'",
                 "addr:housenumber": "10",
                 "addr:postcode": "12030",
                 "addr:street": "Via Saluzzo",
-                "amenity": "fuel",
                 "brand": "Tamoil",
                 "brand:wikidata": "Q706793",
                 "brand:wikipedia": "en:Tamoil",
+                "disused:amenity": "fuel",
                 "fuel:diesel": "yes",
                 "fuel:octane_95": "yes",
                 "name": "Tamoil",
@@ -147,6 +147,23 @@
         },
         {
             "type": "node",
+            "id": 227777077,
+            "lat": 44.6821253,
+            "lon": 7.2766968,
+            "timestamp": "2026-09-15T16:55:11Z",
+            "version": 7,
+            "changeset": 189071891,
+            "user": "Lisapple",
+            "uid": 16291142,
+            "tags": {
+                "brand": "Tamoil",
+                "brand:wikidata": "Q706793",
+                "brand:wikipedia": "fr:Tamoil",
+                "disused:amenity": "fuel"
+            }
+        },
+        {
+            "type": "node",
             "id": 227806951,
             "lat": 44.3977383,
             "lon": 7.8227506,
@@ -230,11 +247,11 @@
             "id": 228302238,
             "lat": 44.3623506,
             "lon": 7.8336395,
-            "timestamp": "2025-09-30T06:23:17Z",
-            "version": 12,
-            "changeset": 172644085,
-            "user": "mauropili",
-            "uid": 1496865,
+            "timestamp": "2026-11-01T17:49:49Z",
+            "version": 14,
+            "changeset": 191330988,
+            "user": "Paolitosss",
+            "uid": 20900475,
             "tags": {
                 "addr:city": "Mondov\u00ec",
                 "addr:place": "km.33+603",
@@ -249,8 +266,10 @@
                 "fuel:octane_95": "yes",
                 "name": "Tamoil",
                 "nohousenumber": "yes",
+                "opening_hours": "24/7",
                 "operator": "T.D.M. S.R.L.",
                 "ref:mise": "44658",
+                "self_service": "yes",
                 "source": "MISE - Ministero Sviluppo Economico"
             }
         },
@@ -291,34 +310,14 @@
         },
         {
             "type": "node",
-            "id": 1473051281,
-            "lat": 44.6547943,
-            "lon": 7.4975079,
-            "timestamp": "2025-10-04T17:51:17Z",
-            "version": 4,
-            "changeset": 172840895,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "tags": {
-                "addr:city": "Saluzzo",
-                "addr:postcode": "12037",
-                "brand": "Carrefour",
-                "brand:wikidata": "Q217599",
-                "brand:wikipedia": "fr:Carrefour (enseigne)",
-                "name": "Carrefour",
-                "shop": "supermarket"
-            }
-        },
-        {
-            "type": "node",
             "id": 1755364241,
             "lat": 43.937829,
             "lon": 7.514151,
-            "timestamp": "2025-10-04T17:54:21Z",
-            "version": 6,
-            "changeset": 172840984,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-09-01T10:39:50Z",
+            "version": 8,
+            "changeset": 188356690,
+            "user": "user_1556219",
+            "uid": 1556219,
             "tags": {
                 "addr:city": "Breil sur Roya",
                 "addr:postcode": "06540",
@@ -326,12 +325,12 @@
                 "brand": "Spar",
                 "brand:wikidata": "Q610492",
                 "name": "Spar",
-                "opening_hours": "Mo-Su 08:00-12:30,16:00-19:00",
+                "opening_hours": "Mo-Tu 08:00-12:30,16:00-19:00; We 08:00-12:30; Th-Sa 08:00-12:30,16:00-19:00; Su 08:15-12:15",
                 "operator": "Spar",
                 "phone": "+33 4 93 04 40 58",
                 "shop": "supermarket",
                 "source": "Bing",
-                "website": "https://magasins.spar.fr/fr/s/spar-breil-sur-roya"
+                "website": "https://spar.casino.fr/stores/tw546/breil-sur-roya-1-place-biancheri"
             }
         },
         {
@@ -339,11 +338,11 @@
             "id": 1932859594,
             "lat": 44.3832906,
             "lon": 7.5411457,
-            "timestamp": "2025-10-30T20:37:22Z",
-            "version": 6,
-            "changeset": 173994817,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-07-28T16:30:26Z",
+            "version": 7,
+            "changeset": 186529737,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:city": "Cuneo",
                 "addr:housenumber": "26",
@@ -354,6 +353,7 @@
                 "clothes": "children",
                 "clothes:for": "0-12",
                 "name": "United Colors of Benetton",
+                "opening_hours": "Tu-Sa 09:30-12:30,15:30-19:00",
                 "phone": "+39 0171 690387",
                 "shop": "clothes",
                 "short_name": "Benetton"
@@ -364,11 +364,11 @@
             "id": 3180506130,
             "lat": 44.5998988,
             "lon": 7.8701716,
-            "timestamp": "2025-10-04T17:55:13Z",
-            "version": 7,
-            "changeset": 172841007,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-11-01T19:39:05Z",
+            "version": 8,
+            "changeset": 191335421,
+            "user": "nick1993",
+            "uid": 3335735,
             "tags": {
                 "addr:city": "Narzole",
                 "addr:postcode": "12068",
@@ -380,8 +380,8 @@
                 "fuel:octane_95": "yes",
                 "name": "Tamoil",
                 "nohousenumber": "yes",
-                "operator": "Tamoil",
-                "ref:mise": "8289",
+                "operator": "Kerocarbo S.R.L.",
+                "ref:mise": "62385",
                 "source": "MISE - Ministero Sviluppo Economico"
             }
         },
@@ -639,17 +639,20 @@
             "id": 5397116320,
             "lat": 44.3856928,
             "lon": 7.544201,
-            "timestamp": "2023-08-21T09:20:30Z",
-            "version": 3,
-            "changeset": 140170765,
-            "user": "DnaX",
-            "uid": 69259,
+            "timestamp": "2026-09-08T16:38:27Z",
+            "version": 6,
+            "changeset": 188732718,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:housenumber": "27",
                 "addr:street": "Corso Nizza",
                 "brand": "Salmoiraghi & Vigan\u00f2",
                 "brand:wikidata": "Q21272314",
+                "email": "cn518@salmoiraghievigano.it",
                 "name": "Salmoiraghi & Vigan\u00f2",
+                "opening_hours": "Mo-Su 08:00-22:00",
+                "phone": "+39 390 171 674",
                 "shop": "optician"
             }
         },
@@ -677,6 +680,29 @@
                 "operator": "Kerocarbo S.R.L.",
                 "ref:mise": "56617",
                 "self_service": "yes",
+                "source": "MISE - Ministero Sviluppo Economico"
+            }
+        },
+        {
+            "type": "node",
+            "id": 5851833446,
+            "lat": 44.5287943,
+            "lon": 8.05001,
+            "timestamp": "2026-09-14T18:54:54Z",
+            "version": 5,
+            "changeset": 189027232,
+            "user": "Lisapple",
+            "uid": 16291142,
+            "tags": {
+                "addr:street": "Circonvallazione Provinciale",
+                "amenity": "fuel",
+                "brand": "Tamoil",
+                "brand:wikidata": "Q706793",
+                "fuel:diesel": "yes",
+                "fuel:octane_95": "yes",
+                "nohousenumber": "yes",
+                "operator": "T.D.M. S.R.L.",
+                "ref:mise": "38756",
                 "source": "MISE - Ministero Sviluppo Economico"
             }
         },
@@ -764,24 +790,24 @@
             "id": 6058231448,
             "lat": 44.389826,
             "lon": 7.5491263,
-            "timestamp": "2025-10-18T17:24:01Z",
-            "version": 8,
-            "changeset": 173460659,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-09-20T15:42:58Z",
+            "version": 10,
+            "changeset": 189304268,
+            "user": "francians",
+            "uid": 9006927,
             "tags": {
-                "addr:city": "Cuneo",
                 "addr:housenumber": "1",
-                "addr:postcode": "12100",
                 "addr:street": "Piazza Tancredi Galimberti",
                 "brand": "Mondadori",
                 "brand:wikidata": "Q85355",
                 "contact:email": "mondadori.cuneostore@gmail.com",
                 "description": "Scrivi una mail indicando i titoli desiderati e l'indirizzo per la spedizione. PAGAMENTI: - SATISPAY sul numero di cellulare 331.6869763 -CARTA DOCENTE; -APP18; BONIFICO ord, IBAN: IT90H0845010201000000007502 - Banca Alpi Marittime - Ag. Cuneo 2",
                 "name": "Mondadori",
-                "operator": "Giannotti Perla",
-                "ref:vatin": "IT03774220044",
-                "shop": "books"
+                "opening_hours": "Mo 15:30-19:30; Tu,Th-Sa 09:00-19:30; We 09:00-13:30,15:30-19:30",
+                "operator": "G.Lab di Labbiente Gabriel",
+                "ref:vatin": "IT01756330054",
+                "shop": "books",
+                "website": "https://www.mondadoristore.it/negozi/libreria/mondadori-bookstore-cuneo/MFR0L6"
             }
         },
         {
@@ -789,11 +815,11 @@
             "id": 6110498860,
             "lat": 44.3884084,
             "lon": 7.5464397,
-            "timestamp": "2026-04-16T12:44:03Z",
-            "version": 5,
-            "changeset": 181411469,
-            "user": "brigio",
-            "uid": 23156354,
+            "timestamp": "2026-09-04T15:22:15Z",
+            "version": 7,
+            "changeset": 188531069,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:city": "Cuneo",
                 "addr:housenumber": "6",
@@ -804,6 +830,7 @@
                 "brand:wikipedia": "en:H&M",
                 "name": "H&M",
                 "opening_hours": "We-Mo 09:30-19:30; Tu 09:00-19:30",
+                "phone": "+39398005991",
                 "shop": "clothes"
             }
         },
@@ -859,11 +886,11 @@
             "id": 6124648009,
             "lat": 44.3871013,
             "lon": 7.5451128,
-            "timestamp": "2025-10-16T09:51:08Z",
-            "version": 5,
-            "changeset": 173356942,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-09-14T15:23:03Z",
+            "version": 9,
+            "changeset": 189017365,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:city": "Cuneo",
                 "addr:housenumber": "20",
@@ -873,7 +900,10 @@
                 "brand:wikidata": "Q1027874",
                 "brand:wikipedia": "en:Calzedonia",
                 "name": "Calzedonia",
-                "shop": "clothes"
+                "opening_hours": "Mo 09:30-19:30; Tu-Sa 09:00-19:30",
+                "phone": "+39 0171 692 066",
+                "shop": "clothes",
+                "website": "https://www.calzedonia.com/it/negozi/piemonte/cuneo/cuneo_corso_nizza_20/CM07.html"
             }
         },
         {
@@ -902,19 +932,21 @@
             "id": 6124649132,
             "lat": 44.3865588,
             "lon": 7.5445913,
-            "timestamp": "2026-04-16T06:36:07Z",
-            "version": 4,
-            "changeset": 181396969,
-            "user": "brigio",
-            "uid": 23156354,
+            "timestamp": "2026-09-15T16:14:53Z",
+            "version": 8,
+            "changeset": 189069972,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:housenumber": "30",
                 "addr:street": "Corso Nizza",
                 "brand": "United Colors of Benetton",
                 "brand:wikidata": "Q817139",
                 "brand:wikipedia": "en:Benetton Group",
+                "clothes": "women;men;underwear;children",
                 "name": "United Colors of Benetton",
                 "opening_hours": "Mo 15:30-19:30; Tu,Fr 09:30-19:30; We,Th,Sa 09:30-12:30,15:30-19:30",
+                "phone": "+39 0171 480 285",
                 "shop": "clothes",
                 "short_name": "Benetton"
             }
@@ -1076,11 +1108,11 @@
             "id": 6269292539,
             "lat": 44.3927669,
             "lon": 7.5508863,
-            "timestamp": "2025-10-23T08:04:17Z",
-            "version": 5,
-            "changeset": 173660495,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-09-08T16:38:27Z",
+            "version": 8,
+            "changeset": 188732718,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:city": "Borgo San Giuseppe",
                 "addr:housenumber": "32",
@@ -1088,8 +1120,12 @@
                 "addr:street": "Via Roma",
                 "brand": "Kasanova",
                 "brand:wikidata": "Q116214505",
+                "email": "cuneo.easy@kasanova.it",
                 "name": "Kasanova",
-                "shop": "houseware"
+                "opening_hours": "Mo-Sa 09:30-19:30; Su 10:00-19:30",
+                "phone": "+39 0171 189 195",
+                "shop": "houseware",
+                "website": "https://www.kasanova.com/it/stores/kasanova-easy-cuneo-via-roma-32"
             }
         },
         {
@@ -1097,11 +1133,11 @@
             "id": 6403084267,
             "lat": 44.3469758,
             "lon": 7.5051536,
-            "timestamp": "2025-10-17T19:34:27Z",
-            "version": 2,
-            "changeset": 173425738,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-09-14T15:23:03Z",
+            "version": 5,
+            "changeset": 189017365,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:city": "Borgo San Dalmazzo",
                 "addr:housenumber": "78",
@@ -1110,8 +1146,12 @@
                 "brand": "OVS",
                 "brand:wikidata": "Q2042514",
                 "brand:wikipedia": "en:OVS (company)",
+                "email": "1643f@ovs.it",
                 "name": "OVS",
-                "shop": "clothes"
+                "opening_hours": "Mo-Sa 09:00-19:30; Su 09:30-19:30",
+                "phone": "+39 0171 265 164",
+                "shop": "clothes",
+                "website": "https://www.ovs.it/it/it/stores/italia/piemonte/cuneo/ovs-borgo-san-dalmazzo"
             }
         },
         {
@@ -1119,11 +1159,11 @@
             "id": 6541841947,
             "lat": 44.3937483,
             "lon": 7.5831192,
-            "timestamp": "2025-10-17T19:31:31Z",
-            "version": 4,
-            "changeset": 173425629,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-09-14T15:23:03Z",
+            "version": 7,
+            "changeset": 189017365,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:city": "Cuneo",
                 "addr:postcode": "12100",
@@ -1131,9 +1171,12 @@
                 "brand": "OVS",
                 "brand:wikidata": "Q2042514",
                 "brand:wikipedia": "en:OVS (company)",
+                "email": "1508f@ovs.it",
                 "name": "OVS",
                 "opening_hours": "Mo-Sa 09:00-20:30; Su 09:00-20:00",
-                "shop": "clothes"
+                "phone": "+39 0171 346 124",
+                "shop": "clothes",
+                "website": "https://www.ovs.it/it/it/stores/italia/piemonte/cuneo/ovs-cuneo-2"
             }
         },
         {
@@ -1163,11 +1206,11 @@
             "id": 6541876003,
             "lat": 44.3934477,
             "lon": 7.5824874,
-            "timestamp": "2026-02-02T13:36:35Z",
-            "version": 5,
-            "changeset": 178007280,
-            "user": "Paolitosss",
-            "uid": 20900475,
+            "timestamp": "2026-09-08T16:38:27Z",
+            "version": 8,
+            "changeset": 188732718,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:city": "Cuneo",
                 "addr:housenumber": "8",
@@ -1175,7 +1218,10 @@
                 "addr:street": "Via Margarita",
                 "brand": "Salmoiraghi & Vigan\u00f2",
                 "brand:wikidata": "Q21272314",
+                "email": "cn224@salmoiraghievigano.it",
                 "name": "Salmoiraghi & Vigan\u00f2",
+                "opening_hours": "Mo-Su 08:00-22:00",
+                "phone": "+39 0171 402 499",
                 "shop": "optician"
             }
         },
@@ -1202,11 +1248,11 @@
             "id": 6542455191,
             "lat": 44.3924932,
             "lon": 7.5826587,
-            "timestamp": "2025-10-16T11:10:34Z",
-            "version": 3,
-            "changeset": 173360325,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-09-14T15:23:03Z",
+            "version": 6,
+            "changeset": 189017365,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "addr:city": "Cuneo",
                 "addr:housenumber": "8",
@@ -1217,6 +1263,7 @@
                 "brand:wikipedia": "en:Foot Locker",
                 "name": "Foot Locker",
                 "opening_hours": "Mo-Sa 09:00-20:30; Su 09:00-20:00",
+                "phone": "+39 0171 708 053",
                 "shop": "shoes"
             }
         },
@@ -1520,21 +1567,21 @@
             "id": 11267662527,
             "lat": 44.6895793,
             "lon": 7.8795567,
-            "timestamp": "2025-12-25T19:48:16Z",
-            "version": 2,
-            "changeset": 176407587,
-            "user": "Marco_Fix",
-            "uid": 3338651,
+            "timestamp": "2026-08-19T21:48:47Z",
+            "version": 3,
+            "changeset": 187714327,
+            "user": "toponomastica_comune_arenzano",
+            "uid": 14257573,
             "tags": {
                 "addr:city": "Bra",
                 "addr:housenumber": "22l",
                 "addr:street": "Strada Orti",
                 "check_date": "2023-10-16",
+                "contact:mobile": "+39 366 894 1251",
                 "currency:XBT": "yes",
                 "name": "Residenza da Luisa",
                 "payment:lightning": "yes",
                 "payment:onchain": "no",
-                "phone": "+39 3668941251",
                 "tourism": "apartment"
             }
         },
@@ -1543,16 +1590,20 @@
             "id": 11700962147,
             "lat": 44.646894,
             "lon": 7.656245,
-            "timestamp": "2024-03-08T19:20:36Z",
-            "version": 2,
-            "changeset": 148398394,
-            "user": "nick1993",
-            "uid": 3335735,
+            "timestamp": "2026-09-08T16:38:27Z",
+            "version": 5,
+            "changeset": 188732718,
+            "user": "Lisapple",
+            "uid": 16291142,
             "tags": {
                 "brand": "Mondadori",
                 "brand:wikidata": "Q85355",
+                "email": "mondadori.savigliano@gmail.com",
                 "name": "Mondadori",
-                "shop": "books"
+                "opening_hours": "Mo 15:00-19:00; Tu-Sa 09:00-19:00",
+                "phone": "+39 0172 050 117",
+                "shop": "books",
+                "website": "https://www.mondadoristore.it/negozi/libreria/mondadori-bookstore-savigliano/MFR04J"
             }
         },
         {
@@ -1816,6 +1867,40 @@
             }
         },
         {
+            "type": "node",
+            "id": 13828069783,
+            "lat": 44.7937694,
+            "lon": 7.3740782,
+            "timestamp": "2026-10-08T23:29:11Z",
+            "version": 2,
+            "changeset": 190226050,
+            "user": "SandroB",
+            "uid": 1125851,
+            "tags": {
+                "brand": "Conad",
+                "brand:wikidata": "Q639075",
+                "name": "Conad",
+                "shop": "supermarket"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14306118749,
+            "lat": 44.6508483,
+            "lon": 7.4925984,
+            "timestamp": "2026-10-21T13:17:45Z",
+            "version": 1,
+            "changeset": 190836635,
+            "user": "Paolitosss",
+            "uid": 20900475,
+            "tags": {
+                "brand": "Expert",
+                "brand:wikidata": "Q680990",
+                "name": "Expert",
+                "shop": "electronics"
+            }
+        },
+        {
             "type": "way",
             "id": 318607510,
             "timestamp": "2025-06-15T20:43:28Z",
@@ -1902,11 +1987,11 @@
         {
             "type": "way",
             "id": 383363166,
-            "timestamp": "2023-09-12T21:21:13Z",
-            "version": 3,
-            "changeset": 141182110,
-            "user": "nick1993",
-            "uid": 3335735,
+            "timestamp": "2026-09-08T15:23:14Z",
+            "version": 4,
+            "changeset": 188729149,
+            "user": "Lisapple",
+            "uid": 16291142,
             "nodes": [
                 3866148570,
                 3866148543,
@@ -1934,7 +2019,10 @@
                 "brand:wikidata": "Q509349",
                 "building": "yes",
                 "name": "Decathlon",
-                "shop": "sports"
+                "opening_hours": "Mo-Su 09:00-20:00",
+                "phone": "+39 0172 191 5219",
+                "shop": "sports",
+                "website": "https://www.decathlon.it/store-view/negozio-sport-santa-vittoria-d-alba-cuneo-0070070500705"
             }
         }
     ],

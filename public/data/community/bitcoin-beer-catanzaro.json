@@ -7,7 +7,7 @@
     "idlocalita": "catanzaro",
     "telegram_weburl": "https://web.telegram.org/a/#-1002045815905",
     "telegram_app": "https://t.me/BitcoinCalabria_BitCal",
-    "telegram_members": 95.0,
+    "telegram_members": 96.0,
     "network": "bitcoinbeer",
     "poi": [
         {
@@ -177,13 +177,13 @@
         {
             "type": "node",
             "id": 1460398154,
-            "lat": 38.8428777,
-            "lon": 16.6475122,
-            "timestamp": "2025-10-02T06:26:48Z",
-            "version": 9,
-            "changeset": 172733633,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 38.8428939,
+            "lon": 16.6475014,
+            "timestamp": "2026-10-06T16:44:34Z",
+            "version": 10,
+            "changeset": 190102152,
+            "user": "Giorgio543143",
+            "uid": 16701886,
             "tags": {
                 "addr:city": "Catanzaro",
                 "addr:postcode": "88100",
@@ -261,6 +261,25 @@
                 "brand:wikidata": "Q1414836",
                 "name": "Upim",
                 "shop": "department_store"
+            }
+        },
+        {
+            "type": "node",
+            "id": 1856099793,
+            "lat": 38.8432754,
+            "lon": 16.6453743,
+            "timestamp": "2026-10-18T16:30:17Z",
+            "version": 8,
+            "changeset": 190705608,
+            "user": "GBAB",
+            "uid": 3335899,
+            "tags": {
+                "brand": "MediaWorld",
+                "brand:wikidata": "Q2381223",
+                "name": "MediaWorld",
+                "operator": "MediaMarket S.p.A.",
+                "shop": "electronics",
+                "wheelchair": "yes"
             }
         },
         {
@@ -626,13 +645,13 @@
         {
             "type": "node",
             "id": 5280108646,
-            "lat": 39.0718332,
-            "lon": 17.1277972,
-            "timestamp": "2025-10-03T15:03:44Z",
-            "version": 3,
-            "changeset": 172796717,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 39.0717306,
+            "lon": 17.1278178,
+            "timestamp": "2026-07-25T14:04:55Z",
+            "version": 4,
+            "changeset": 186348455,
+            "user": "Francesco Placco",
+            "uid": 354689,
             "tags": {
                 "addr:city": "Crotone",
                 "addr:housenumber": "54",
@@ -1012,24 +1031,6 @@
                 "operator": "Decathlon",
                 "shop": "sports",
                 "wheelchair": "yes"
-            }
-        },
-        {
-            "type": "node",
-            "id": 8090970557,
-            "lat": 38.7166509,
-            "lon": 16.290759,
-            "timestamp": "2025-09-29T11:05:08Z",
-            "version": 2,
-            "changeset": 172606965,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "tags": {
-                "amenity": "fuel",
-                "brand": "Tamoil",
-                "brand:wikidata": "Q706793",
-                "brand:wikipedia": "en:Tamoil",
-                "operator": "Tamoil"
             }
         },
         {
@@ -1745,6 +1746,30 @@
                 "name": "Expert",
                 "opening_hours": "Mo-Sa 09:30-13:00,16:15-19:00",
                 "shop": "electronics",
+                "wheelchair": "yes"
+            }
+        },
+        {
+            "type": "way",
+            "id": 175518039,
+            "timestamp": "2026-12-15T14:56:10Z",
+            "version": 4,
+            "changeset": 193333403,
+            "user": "damianeue",
+            "uid": 10124288,
+            "nodes": [
+                1860945025,
+                1860944845,
+                1860945014,
+                1860944873,
+                1860945025
+            ],
+            "tags": {
+                "brand": "Upim",
+                "brand:wikidata": "Q1414836",
+                "building": "yes",
+                "name": "Upim",
+                "shop": "department_store",
                 "wheelchair": "yes"
             }
         },
