@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/fuel</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/restaurant</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/atm</loc>
     <lastmod>2026-11-20</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/amenity/bar</loc>
-    <lastmod>2026-11-24</lastmod>
-  </url>
-  <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/fast_food</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/amenity/bar</loc>
+    <lastmod>2026-11-24</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/cafe</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/pub</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/dentist</loc>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/parcel_locker</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/amenity/marketplace</loc>
@@ -174,51 +174,51 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/supermarket</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/clothes</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/electronics</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/books</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/optician</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/houseware</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/shoes</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/houseware</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/department_store</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/sports</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/cosmetics</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/herbalist</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/convenience</loc>
     <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/herbalist</loc>
-    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/furniture</loc>
@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/doityourself</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/beauty</loc>
@@ -265,24 +265,24 @@
     <lastmod>2025-11-29</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/bakery</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/butcher</loc>
+    <lastmod>2026-10-23</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/wine</loc>
     <lastmod>2026-10-16</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/butcher</loc>
-    <lastmod>2026-10-23</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/bakery</loc>
+    <lastmod>2026-07-06</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/travel_agency</loc>
     <lastmod>2026-07-04</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/motorcycle</loc>
-    <lastmod>2026-09-17</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/pet</loc>
+    <lastmod>2025-12-24</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/deli</loc>
@@ -293,12 +293,24 @@
     <lastmod>2026-07-01</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/pet</loc>
-    <lastmod>2025-12-24</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/motorcycle</loc>
+    <lastmod>2026-09-17</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/trade</loc>
     <lastmod>2025-10-17</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/cannabis</loc>
+    <lastmod>2025-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/kiosk</loc>
+    <lastmod>2025-10-22</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/florist</loc>
+    <lastmod>2026-01-05</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/tattoo</loc>
@@ -309,32 +321,12 @@
     <lastmod>2025-10-10</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/kiosk</loc>
-    <lastmod>2025-10-22</lastmod>
-  </url>
-  <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/cannabis</loc>
-    <lastmod>2025-11-12</lastmod>
-  </url>
-  <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/florist</loc>
-    <lastmod>2026-01-05</lastmod>
-  </url>
-  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/hardware</loc>
     <lastmod>2024-12-03</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/coffee</loc>
-    <lastmod>2026-06-27</lastmod>
-  </url>
-  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/no</loc>
     <lastmod>2026-06-18</lastmod>
-  </url>
-  <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/appliance</loc>
-    <lastmod>2026-03-24</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/greengrocer</loc>
@@ -345,48 +337,56 @@
     <lastmod>2025-11-11</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/mobile_phone</loc>
-    <lastmod>2024-07-06</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/coffee</loc>
+    <lastmod>2026-06-27</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/massage</loc>
-    <lastmod>2026-08-21</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/appliance</loc>
+    <lastmod>2026-03-24</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/stationery</loc>
     <lastmod>2025-05-14</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/variety_store</loc>
-    <lastmod>2025-10-06</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/health_food</loc>
+    <lastmod>2025-02-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/mobile_phone</loc>
+    <lastmod>2024-07-06</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/perfumery</loc>
     <lastmod>2026-10-25</lastmod>
   </url>
   <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/variety_store</loc>
+    <lastmod>2025-10-06</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/massage</loc>
+    <lastmod>2026-08-21</lastmod>
+  </url>
+  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/repair</loc>
     <lastmod>2026-10-11</lastmod>
-  </url>
-  <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/pet_grooming</loc>
-    <lastmod>2025-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/health_food</loc>
-    <lastmod>2025-02-03</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/fashion_accessories</loc>
     <lastmod>2025-10-05</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/newsagent</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/pet_grooming</loc>
+    <lastmod>2025-12-22</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/medical_supply</loc>
-    <lastmod>2024-07-06</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/second_hand</loc>
+    <lastmod>2026-02-06</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/leather</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/car</loc>
@@ -397,20 +397,28 @@
     <lastmod>2023-11-17</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/gold_buyer</loc>
-    <lastmod>2024-11-10</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/newsagent</loc>
+    <lastmod>2026-11-24</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/second_hand</loc>
-    <lastmod>2026-02-06</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/medical_supply</loc>
+    <lastmod>2024-07-06</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/cheese</loc>
-    <lastmod>2025-12-26</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/mall</loc>
+    <lastmod>2025-09-29</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/beauty_supply</loc>
     <lastmod>2026-07-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/honey</loc>
+    <lastmod>2025-05-29</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/cheese</loc>
+    <lastmod>2025-12-26</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/funeral_directors</loc>
@@ -429,24 +437,12 @@
     <lastmod>2025-07-15</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/mall</loc>
-    <lastmod>2025-09-29</lastmod>
-  </url>
-  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/games</loc>
     <lastmod>2026-03-20</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/kitchen</loc>
-    <lastmod>2025-10-05</lastmod>
-  </url>
-  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/water</loc>
     <lastmod>2026-04-16</lastmod>
-  </url>
-  <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/honey</loc>
-    <lastmod>2025-05-29</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/tools</loc>
@@ -457,12 +453,12 @@
     <lastmod>2025-08-08</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/tailor</loc>
-    <lastmod>2026-08-21</lastmod>
-  </url>
-  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/seafood</loc>
     <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/kitchen</loc>
+    <lastmod>2025-10-05</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/e-cigarette</loc>
@@ -473,24 +469,28 @@
     <lastmod>2025-03-03</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/leather</loc>
-    <lastmod>2025-03-01</lastmod>
-  </url>
-  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/car_parts</loc>
     <lastmod>2025-02-18</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/frame</loc>
-    <lastmod>2026-05-06</lastmod>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/tailor</loc>
+    <lastmod>2026-08-21</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/safety_equipment</loc>
     <lastmod>2026-03-18</lastmod>
   </url>
   <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/frame</loc>
+    <lastmod>2026-05-06</lastmod>
+  </url>
+  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/interior_decoration</loc>
     <lastmod>2023-05-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/musical_instrument</loc>
+    <lastmod>2025-11-12</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/clothesaddr:postcode=34170</loc>
@@ -538,11 +538,15 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/equipment_rental</loc>
-    <lastmod>2023-07-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/estate_agent</loc>
     <lastmod>2025-08-30</lastmod>
+  </url>
+  <url>
+    <loc>https://bitcoinitalianetwork.com/ost/shop/gold_buyer</loc>
+    <lastmod>2024-11-10</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/atm_crypto</loc>
@@ -581,20 +585,16 @@
     <lastmod>2024-09-24</lastmod>
   </url>
   <url>
-    <loc>https://bitcoinitalianetwork.com/ost/shop/musical_instrument</loc>
-    <lastmod>2025-11-12</lastmod>
-  </url>
-  <url>
     <loc>https://bitcoinitalianetwork.com/ost/shop/fruit</loc>
     <lastmod>2026-03-03</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/cuisine/pizza</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/cuisine/italian</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/cuisine/kebab</loc>
@@ -870,7 +870,7 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/tourism/hotel</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/tourism/apartment</loc>
@@ -906,7 +906,7 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/craft/photographer</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/craft/electrician</loc>
@@ -994,7 +994,7 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/healthcare/physiotherapist</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/healthcare/alternative</loc>
@@ -1114,7 +1114,7 @@
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/sport/multi</loc>
-    <lastmod>2025-11-23</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bitcoinitalianetwork.com/ost/sport/equestrian</loc>

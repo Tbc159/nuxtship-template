@@ -7,7 +7,7 @@
     "idlocalita": "siracusa",
     "telegram_weburl": "https://web.telegram.org/a/#-1002018694442",
     "telegram_app": "https://t.me/bitcoinbeersiracusa",
-    "telegram_members": 8.0,
+    "telegram_members": 7.0,
     "network": "bitcoinbeer",
     "poi": [
         {
@@ -337,6 +337,24 @@
         },
         {
             "type": "node",
+            "id": 6193164313,
+            "lat": 37.0691935,
+            "lon": 15.2841119,
+            "timestamp": "2026-10-21T14:14:32Z",
+            "version": 5,
+            "changeset": 190839276,
+            "user": "fayor",
+            "uid": 743479,
+            "tags": {
+                "brand": "OVS",
+                "brand:wikidata": "Q2042514",
+                "brand:wikipedia": "it:OVS",
+                "name": "Ovs",
+                "shop": "clothes"
+            }
+        },
+        {
+            "type": "node",
             "id": 6204632123,
             "lat": 37.0836188,
             "lon": 15.2895048,
@@ -635,6 +653,25 @@
         },
         {
             "type": "node",
+            "id": 6546231372,
+            "lat": 37.0688102,
+            "lon": 15.262074,
+            "timestamp": "2026-10-17T17:59:45Z",
+            "version": 16,
+            "changeset": 190663021,
+            "user": "GBAB",
+            "uid": 3335899,
+            "tags": {
+                "brand": "MediaWorld",
+                "brand:wikidata": "Q2381223",
+                "level": "0",
+                "name": "Mediaworld",
+                "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-21:00",
+                "shop": "electronics"
+            }
+        },
+        {
+            "type": "node",
             "id": 6590889885,
             "lat": 37.2891173,
             "lon": 14.9940146,
@@ -778,6 +815,24 @@
         },
         {
             "type": "node",
+            "id": 8098914663,
+            "lat": 37.0991657,
+            "lon": 15.2676349,
+            "timestamp": "2026-10-21T14:14:32Z",
+            "version": 5,
+            "changeset": 190839276,
+            "user": "fayor",
+            "uid": 743479,
+            "tags": {
+                "brand": "OVS",
+                "brand:wikidata": "Q2042514",
+                "brand:wikipedia": "it:OVS",
+                "name": "Ovs",
+                "shop": "clothes"
+            }
+        },
+        {
+            "type": "node",
             "id": 8262329092,
             "lat": 37.1620266,
             "lon": 15.0286451,
@@ -819,24 +874,6 @@
             "id": 8262329095,
             "lat": 37.1053981,
             "lon": 14.9472977,
-            "timestamp": "2024-10-09T21:39:37Z",
-            "version": 5,
-            "changeset": 157690762,
-            "user": "fayor",
-            "uid": 743479,
-            "tags": {
-                "brand": "Spar",
-                "brand:wikidata": "Q610492",
-                "brand:wikipedia": "it:SPAR",
-                "name": "Despar",
-                "shop": "convenience"
-            }
-        },
-        {
-            "type": "node",
-            "id": 8262329097,
-            "lat": 37.1254969,
-            "lon": 14.8516757,
             "timestamp": "2024-10-09T21:39:37Z",
             "version": 5,
             "changeset": 157690762,
@@ -987,26 +1024,6 @@
         },
         {
             "type": "node",
-            "id": 8739655885,
-            "lat": 37.111662,
-            "lon": 15.2290534,
-            "timestamp": "2026-05-11T14:54:21Z",
-            "version": 13,
-            "changeset": 182515506,
-            "user": "fayor",
-            "uid": 743479,
-            "tags": {
-                "brand": "Kasanova",
-                "brand:wikidata": "Q116214505",
-                "name": "Kasanova",
-                "note": "prossima chiusura 7/6/2026",
-                "opening_hours": "Mo,Su 10:00-21:00; Tu-Sa 09:30-21:00",
-                "shop": "houseware",
-                "wheelchair": "yes"
-            }
-        },
-        {
-            "type": "node",
             "id": 8776768527,
             "lat": 37.0704321,
             "lon": 15.2833934,
@@ -1066,33 +1083,13 @@
         },
         {
             "type": "node",
-            "id": 9380538791,
-            "lat": 37.2987379,
-            "lon": 14.9987511,
-            "timestamp": "2025-10-26T16:01:01Z",
-            "version": 6,
-            "changeset": 173801413,
-            "user": "fayor",
-            "uid": 743479,
-            "tags": {
-                "brand": "Unieuro",
-                "brand:wikidata": "Q4004687",
-                "contact:housenumber": "18",
-                "contact:street": "Viale John Fitzgerald Kennedy",
-                "name": "Unieuro",
-                "operator": "Unieuro spa",
-                "shop": "electronics"
-            }
-        },
-        {
-            "type": "node",
             "id": 9715965362,
             "lat": 37.1107569,
             "lon": 15.2279685,
             "timestamp": "2024-02-22T20:16:44Z",
             "version": 6,
             "changeset": 147788268,
-            "user": "Tag Upgrade Bot",
+            "user": "user_20033850",
             "uid": 20033850,
             "tags": {
                 "brand": "Tezenis",
@@ -1342,31 +1339,6 @@
                 "name": "Tezenis",
                 "opening_hours": "Mo-Su 09:00-21:00",
                 "shop": "clothes",
-                "wheelchair": "yes"
-            }
-        },
-        {
-            "type": "node",
-            "id": 10261425627,
-            "lat": 37.4698737,
-            "lon": 15.0479306,
-            "timestamp": "2025-10-05T18:24:20Z",
-            "version": 9,
-            "changeset": 172880716,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "tags": {
-                "addr:city": "Catania",
-                "addr:postcode": "95121",
-                "addr:street": "Via Gelso Bianco",
-                "brand": "Mondo Convenienza",
-                "brand:wikidata": "Q55830962",
-                "check_date:currency:XBT": "2023-07-31",
-                "currency:XBT": "yes",
-                "level": "0",
-                "name": "Mondo Convenienza",
-                "opening_hours": "Mo-Su 09:00-21:00",
-                "shop": "furniture",
                 "wheelchair": "yes"
             }
         },
@@ -1645,6 +1617,44 @@
             }
         },
         {
+            "type": "node",
+            "id": 13965511084,
+            "lat": 37.4788599,
+            "lon": 15.0774211,
+            "timestamp": "2026-06-25T16:20:16Z",
+            "version": 1,
+            "changeset": 184593675,
+            "user": "fayor",
+            "uid": 743479,
+            "tags": {
+                "brand": "Upim",
+                "brand:wikidata": "Q1414836",
+                "name": "Upim",
+                "shop": "clothes"
+            }
+        },
+        {
+            "type": "node",
+            "id": 13995882110,
+            "lat": 37.2945516,
+            "lon": 14.8482934,
+            "timestamp": "2026-07-07T17:34:46Z",
+            "version": 1,
+            "changeset": 185283410,
+            "user": "fayor",
+            "uid": 743479,
+            "tags": {
+                "brand": "Upim",
+                "brand:wikidata": "Q1414836",
+                "contact:housenumber": "48",
+                "contact:street": "Via Tenente De Cristofaro",
+                "name": "Upim",
+                "opening_hours": "Mo-Sa 09:00-13:00, 16:30-20:30",
+                "phone": "+39 095 9898563",
+                "shop": "clothes"
+            }
+        },
+        {
             "type": "way",
             "id": 52135634,
             "timestamp": "2026-04-15T21:21:59Z",
@@ -1862,20 +1872,40 @@
         {
             "type": "way",
             "id": 1356290429,
-            "timestamp": "2026-03-25T18:57:19Z",
-            "version": 8,
-            "changeset": 180423166,
+            "timestamp": "2026-07-16T15:15:19Z",
+            "version": 10,
+            "changeset": 185851693,
             "user": "fayor",
             "uid": 743479,
             "nodes": [
                 12817926907,
-                13291145386,
+                13986446691,
                 13291145385,
+                14020215042,
+                14020215041,
+                14020215040,
+                14020215039,
+                14020215038,
+                14020215037,
+                14020215036,
+                14020215035,
+                14020215034,
+                14020215033,
+                14020215032,
+                14020215031,
+                14020215030,
+                13986483330,
+                13986483327,
+                13986483328,
+                13986483329,
+                13986446692,
                 13291148103,
                 5599438141,
                 12817924191,
                 12552674678,
+                13986446690,
                 5599438138,
+                13986446687,
                 5599438124,
                 5598854662,
                 5598854664,
@@ -1887,10 +1917,7 @@
                 12817924183,
                 5599438113,
                 5599438114,
-                5599438125,
-                5599438126,
-                5599438127,
-                5599438128,
+                13986446693,
                 5599438129,
                 12817926904,
                 12817926903,

@@ -15,9 +15,9 @@
             "id": 775971539,
             "lat": 40.3276157,
             "lon": 9.3393533,
-            "timestamp": "2025-08-29T15:46:48Z",
-            "version": 5,
-            "changeset": 171191684,
+            "timestamp": "2026-11-10T12:27:26Z",
+            "version": 6,
+            "changeset": 191740119,
             "user": "dan980",
             "uid": 1240942,
             "tags": {
@@ -29,8 +29,9 @@
                 "brand:wikidata": "Q1634762",
                 "brand:wikipedia": "en:Kuwait Petroleum Corporation",
                 "name": "Q8",
-                "operator": "Q8",
-                "ref:mise": "6699"
+                "operator": "Servizi & Gestioni Italia S.R.L.",
+                "ref:mise": "6699",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -38,9 +39,9 @@
             "id": 2152040922,
             "lat": 40.7176288,
             "lon": 9.0949977,
-            "timestamp": "2026-01-18T16:06:20Z",
-            "version": 5,
-            "changeset": 177380658,
+            "timestamp": "2026-12-13T15:01:26Z",
+            "version": 6,
+            "changeset": 193238434,
             "user": "dan980",
             "uid": 1240942,
             "tags": {
@@ -52,7 +53,31 @@
                 "name": "Tamoil",
                 "operator": "Carta Gabriella",
                 "ref:mise": "30103",
-                "source": "MISE - Ministero Sviluppo Economico"
+                "source": "MISE 20261107"
+            }
+        },
+        {
+            "type": "node",
+            "id": 2279651192,
+            "lat": 40.2840283,
+            "lon": 9.3999211,
+            "timestamp": "2026-11-29T22:34:20Z",
+            "version": 6,
+            "changeset": 192638696,
+            "user": "PrUsT2",
+            "uid": 23926999,
+            "tags": {
+                "addr:city": "Oliena",
+                "addr:street": "Via Salvatore Mannironi",
+                "brand": "Conad",
+                "brand:wikidata": "Q639075",
+                "check_date": "2026-11-29",
+                "check_date:opening_hours": "2026-11-29",
+                "name": "Conad",
+                "opening_hours": "Mo-Sa 08:00-20:00; Su 08:00-13:00",
+                "phone": "+39 0784 285718",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-mannironi-snc-08025-oliena--008719"
             }
         },
         {
@@ -205,13 +230,13 @@
         {
             "type": "node",
             "id": 5416474948,
-            "lat": 40.2470574,
-            "lon": 9.1792366,
-            "timestamp": "2025-10-05T08:42:58Z",
-            "version": 3,
-            "changeset": 172858386,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 40.2470694,
+            "lon": 9.1792127,
+            "timestamp": "2026-11-10T06:53:45Z",
+            "version": 4,
+            "changeset": 191727459,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Orani",
                 "addr:postcode": "08026",
@@ -221,19 +246,20 @@
                 "brand:wikidata": "Q1634762",
                 "name": "Q8",
                 "operator": "Masini Simone",
-                "ref:mise": "21036"
+                "ref:mise": "21036",
+                "source": "MISE 20261107"
             }
         },
         {
             "type": "node",
             "id": 5416491817,
-            "lat": 40.0659853,
-            "lon": 8.9477038,
-            "timestamp": "2025-10-03T10:47:31Z",
-            "version": 3,
-            "changeset": 172784706,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 40.0659721,
+            "lon": 8.947714,
+            "timestamp": "2026-11-08T14:48:30Z",
+            "version": 4,
+            "changeset": 191651710,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Neoneli",
                 "addr:housenumber": "158",
@@ -244,7 +270,8 @@
                 "brand:wikidata": "Q706793",
                 "name": "Tamoil",
                 "operator": "Sulis Alessandra",
-                "ref:mise": "34441"
+                "ref:mise": "34441",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -269,19 +296,24 @@
             "id": 5879448885,
             "lat": 40.3160895,
             "lon": 9.3207558,
-            "timestamp": "2025-10-05T08:47:23Z",
-            "version": 3,
-            "changeset": 172858517,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-11-29T22:41:29Z",
+            "version": 4,
+            "changeset": 192638897,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Nuoro",
                 "addr:postcode": "08100",
                 "addr:street": "Via Santa Barbara",
                 "brand": "Conad City",
                 "brand:wikidata": "Q57543102",
+                "check_date": "2026-11-29",
+                "check_date:opening_hours": "2026-11-29",
                 "name": "Conad City",
-                "shop": "supermarket"
+                "opening_hours": "Mo 08:00-13:00; Tu-Sa 08:00-20:00",
+                "phone": "+39 0784 231385",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-city-via-s-barbara-snc-08100-nuoro--003832"
             }
         },
         {
@@ -387,11 +419,11 @@
             "id": 9877578139,
             "lat": 40.5870649,
             "lon": 9.0013852,
-            "timestamp": "2025-10-05T08:48:41Z",
-            "version": 3,
-            "changeset": 172858555,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-08T14:36:53Z",
+            "version": 4,
+            "changeset": 193014216,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Ozieri",
                 "addr:housenumber": "2",
@@ -405,7 +437,7 @@
                 "name": "Tamoil",
                 "operator": "Tamoil Sanna Mariarosa",
                 "ref:mise": "16288",
-                "source": "MISE - Ministero Sviluppo Economico"
+                "source": "MISE 20261107"
             }
         },
         {
@@ -469,19 +501,21 @@
             "id": 11190532436,
             "lat": 40.5796881,
             "lon": 9.7039487,
-            "timestamp": "2025-09-14T14:39:38Z",
-            "version": 2,
-            "changeset": 171921616,
-            "user": "mingo23",
-            "uid": 1902578,
+            "timestamp": "2026-11-28T18:45:31Z",
+            "version": 3,
+            "changeset": 192591894,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Siniscola",
                 "addr:postcode": "08029",
                 "addr:street": "Via Giacomo Matteotti",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
+                "check_date": "2026-11-28",
+                "check_date:opening_hours": "2026-11-28",
                 "name": "Conad",
-                "opening_hours": "Mo-Su 08:00-21:00",
+                "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-20:30",
                 "operator": "Juntos Srl",
                 "payment:cash": "yes",
                 "payment:mastercard": "yes",
@@ -497,11 +531,11 @@
             "id": 11211802738,
             "lat": 40.3242847,
             "lon": 9.3296922,
-            "timestamp": "2025-10-05T08:49:34Z",
-            "version": 5,
-            "changeset": 172858593,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-11-30T14:37:22Z",
+            "version": 6,
+            "changeset": 192666039,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Nuoro",
                 "addr:housenumber": "2",
@@ -509,11 +543,16 @@
                 "addr:street": "Viale Europa",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
+                "check_date": "2026-11-30",
+                "check_date:opening_hours": "2026-11-30",
+                "level": "0",
                 "name": "Conad",
                 "name:de": "CONAD",
                 "name:en": "CONAD",
-                "opening_hours": "Su-Fr 07:30-20:30; Sa 08:30-13:30",
-                "shop": "supermarket"
+                "opening_hours": "Mo-Sa 07:30-20:30; Su 08:30-13:30",
+                "phone": "+39 0784 252111",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-viale-europa-2-08100-nuoro--008417"
             }
         },
         {
@@ -521,11 +560,11 @@
             "id": 12855173529,
             "lat": 40.3947715,
             "lon": 9.6330083,
-            "timestamp": "2025-05-22T10:27:27Z",
-            "version": 1,
-            "changeset": 166605865,
-            "user": "aboc",
-            "uid": 21696131,
+            "timestamp": "2026-11-10T08:43:22Z",
+            "version": 2,
+            "changeset": 191731247,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Galtell\u00ec",
                 "addr:postcode": "08020",
@@ -535,18 +574,19 @@
                 "brand:wikidata": "Q706793",
                 "fuel:lpg": "yes",
                 "name": "Tamoil",
-                "operator": "Solinas Dario",
-                "ref:mise": "32223"
+                "operator": "TDM srl",
+                "ref:mise": "44862",
+                "source": "MISE 20261107"
             }
         },
         {
             "type": "way",
             "id": 62201186,
-            "timestamp": "2024-08-09T18:42:00Z",
-            "version": 5,
-            "changeset": 155036158,
-            "user": "Panpa",
-            "uid": 11404081,
+            "timestamp": "2026-12-02T21:33:37Z",
+            "version": 6,
+            "changeset": 192771805,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "nodes": [
                 775883682,
                 775883750,
@@ -581,8 +621,9 @@
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
                 "building": "yes",
+                "check_date": "2026-12-02",
                 "layer": "1",
-                "name": "Conad",
+                "name": "Conad Superstore",
                 "opening_hours": "Mo-Sa 07:30-21:00; Su 08:30-21:00",
                 "operator": "Conad",
                 "payment:bancomat": "yes",
@@ -591,17 +632,17 @@
                 "phone": "+39 0784 204371",
                 "shop": "supermarket",
                 "toilets": "yes",
-                "website": "https://www.conad.it/ricerca-negozi/negozio.008430.html"
+                "website": "https://www.conad.it/ricerca-negozi/conad-superstore-localita-biscollai-snc-08100-nuoro--008430"
             }
         },
         {
             "type": "way",
             "id": 221232682,
-            "timestamp": "2022-02-08T07:40:46Z",
-            "version": 3,
-            "changeset": 117147499,
-            "user": "Fabiano Peddis",
-            "uid": 1096017,
+            "timestamp": "2026-11-27T18:03:05Z",
+            "version": 4,
+            "changeset": 192552869,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "nodes": [
                 2302806482,
                 2302806481,
@@ -624,8 +665,14 @@
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
                 "building": "yes",
+                "check_date": "2026-11-27",
+                "check_date:opening_hours": "2026-11-27",
+                "level": "0",
                 "name": "Conad",
-                "shop": "supermarket"
+                "opening_hours": "Mo-Sa 07:30-20:30; Su 08:30-13:30, 16:00-20:00",
+                "phone": "+39 0785 70505",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-viale-gramsci-2-08015-macomer--008432"
             }
         },
         {
@@ -656,11 +703,11 @@
         {
             "type": "way",
             "id": 295518022,
-            "timestamp": "2023-09-23T07:44:14Z",
-            "version": 3,
-            "changeset": 141632019,
-            "user": "Fabiano Peddis",
-            "uid": 1096017,
+            "timestamp": "2026-11-10T06:53:45Z",
+            "version": 4,
+            "changeset": 191727459,
+            "user": "dan980",
+            "uid": 1240942,
             "nodes": [
                 2992505080,
                 2992505066,
@@ -676,19 +723,20 @@
                 "brand": "Q8",
                 "brand:wikidata": "Q1634762",
                 "name": "Q8",
-                "operator": "Arru Francesca",
-                "ref:mise": "33663",
+                "operator": "Carta Sebastiano",
+                "ref:mise": "48996",
+                "source": "MISE 20261107",
                 "source:date": "2018-04-16"
             }
         },
         {
             "type": "way",
             "id": 296550184,
-            "timestamp": "2025-10-05T08:52:59Z",
-            "version": 3,
-            "changeset": 172858723,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-01T15:19:22Z",
+            "version": 4,
+            "changeset": 192712361,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "nodes": [
                 3003441689,
                 3003441688,
@@ -707,21 +755,26 @@
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
                 "building": "yes",
+                "check_date": "2026-12-01",
+                "check_date:opening_hours": "2026-12-01",
                 "name": "Conad",
+                "opening_hours": "Mo-Sa 08:15-20:00",
                 "payment:cash": "yes",
                 "payment:credit_cards": "yes",
                 "payment:debit_cards": "yes",
-                "shop": "supermarket"
+                "phone": "+39 0784 621007",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-stazione-snc-08038-sorgono--008424"
             }
         },
         {
             "type": "way",
             "id": 824931251,
-            "timestamp": "2025-10-05T08:54:35Z",
-            "version": 4,
-            "changeset": 172858780,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-11-10T15:58:17Z",
+            "version": 5,
+            "changeset": 191750403,
+            "user": "dan980",
+            "uid": 1240942,
             "nodes": [
                 7702897294,
                 7702897295,
@@ -745,7 +798,8 @@
                 "name": "Tamoil",
                 "opening_hours": "24/7",
                 "operator": "Fronteddu Lorenzo & C. S.N.C.",
-                "ref:mise": "19967"
+                "ref:mise": "19967",
+                "source": "MISE 20261107"
             }
         }
     ],

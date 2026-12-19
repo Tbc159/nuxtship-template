@@ -33,13 +33,13 @@
         {
             "type": "node",
             "id": 228749201,
-            "lat": 40.7215358,
-            "lon": 8.5653306,
-            "timestamp": "2025-09-30T09:47:32Z",
-            "version": 9,
-            "changeset": 172651883,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 40.7215411,
+            "lon": 8.565396,
+            "timestamp": "2026-12-08T07:08:05Z",
+            "version": 10,
+            "changeset": 192994339,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:postcode": "07100",
@@ -47,9 +47,9 @@
                 "amenity": "fuel",
                 "brand": "Tamoil",
                 "brand:wikidata": "Q706793",
-                "name": "TAMOIL",
-                "operator": "Marceddu Andrea",
-                "ref:mise": "19494"
+                "operator": "Pad Multienergy S.P.A",
+                "ref:mise": "48423",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -57,11 +57,11 @@
             "id": 793607390,
             "lat": 40.830098,
             "lon": 8.4140537,
-            "timestamp": "2025-03-03T09:11:55Z",
-            "version": 9,
-            "changeset": 163151799,
-            "user": "mlbiche",
-            "uid": 21680427,
+            "timestamp": "2026-11-27T12:28:52Z",
+            "version": 10,
+            "changeset": 192536648,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Porto Torres",
                 "addr:postcode": "07046",
@@ -70,24 +70,26 @@
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
+                "check_date": "2026-11-27",
+                "check_date:opening_hours": "2026-11-27",
                 "name": "Conad",
-                "opening_hours": "Mo-Sa 08:00-20:30; Su 08:00-13:00",
+                "opening_hours": "Mo-Sa 08:00-20:00; Su 08:00-13:00",
                 "operator": "CONAD Soc. Coop.",
                 "phone": "+39 079 502892",
                 "shop": "supermarket",
-                "website": "https://www.conad.it"
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-delle-vigne-snc-07046-porto-torres--005740"
             }
         },
         {
             "type": "node",
             "id": 1167085561,
-            "lat": 40.7292404,
-            "lon": 8.8142202,
-            "timestamp": "2025-10-08T18:49:17Z",
-            "version": 4,
-            "changeset": 173019073,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 40.7292495,
+            "lon": 8.8142099,
+            "timestamp": "2026-12-18T08:12:59Z",
+            "version": 5,
+            "changeset": 193452338,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Chiaramonti",
                 "addr:postcode": "07030",
@@ -97,9 +99,10 @@
                 "brand:wikipedia": "en:Kuwait Petroleum Corporation",
                 "fuel:diesel": "yes",
                 "fuel:octane_95": "yes",
-                "name": "Q8",
-                "operator": "Caffe' Rally di Luca Soddu",
-                "ref:mise": "39784"
+                "name": "Stazione Caff\u00e8 Rally",
+                "operator": "Canopoli Fabiola",
+                "ref:mise": "59197",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -107,11 +110,11 @@
             "id": 1482252702,
             "lat": 40.9040316,
             "lon": 8.6879711,
-            "timestamp": "2021-11-10T16:10:22Z",
-            "version": 4,
-            "changeset": 113615263,
-            "user": "Fabiano Peddis",
-            "uid": 1096017,
+            "timestamp": "2026-12-17T14:06:44Z",
+            "version": 5,
+            "changeset": 193423027,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Castelsardo",
                 "addr:housenumber": "29",
@@ -124,8 +127,9 @@
                 "fuel:diesel": "yes",
                 "fuel:octane_95": "yes",
                 "name": "Q8",
-                "operator": "Car Service di Bitti Daniele e C. Snc",
-                "ref:mise": "33769"
+                "operator": "Q8 Alinelmar Di Abozzi",
+                "ref:mise": "47662",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -133,18 +137,23 @@
             "id": 1550261316,
             "lat": 40.9022119,
             "lon": 9.1006697,
-            "timestamp": "2026-01-05T14:25:13Z",
-            "version": 5,
-            "changeset": 176864336,
-            "user": "dan980",
-            "uid": 1240942,
+            "timestamp": "2026-11-26T19:07:34Z",
+            "version": 6,
+            "changeset": 192509253,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
+                "addr:postcode": "07029",
+                "addr:street": "Via Sicilia",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
+                "check_date": "2026-11-26",
+                "check_date:opening_hours": "2026-11-26",
                 "name": "Conad",
-                "opening_hours": "Mo-Sa 08:30-13:30, 16:00-20:00; Su 09:00-13:00",
+                "opening_hours": "Mo-Sa 08:30-20:30; Su 08:00-13:00",
+                "phone": "+39 079 635363",
                 "shop": "supermarket",
-                "website": "https://www.conad.it/conad/home/puntivendita/dettaglio.html?idPdv=5430"
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-sicilia-snc-07029-tempio-pausania--008425"
             }
         },
         {
@@ -152,11 +161,11 @@
             "id": 1885880892,
             "lat": 40.9272851,
             "lon": 8.8207023,
-            "timestamp": "2025-10-08T18:50:18Z",
-            "version": 5,
-            "changeset": 173019114,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-13T10:29:46Z",
+            "version": 6,
+            "changeset": 193227941,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Valledoria",
                 "addr:housenumber": "132",
@@ -171,7 +180,8 @@
                 "fuel_service": "full",
                 "name": "Tamoil",
                 "operator": "F.lli Pala S.A.S. di Salvatore Andrea Pala e C.",
-                "ref:mise": "16014"
+                "ref:mise": "16014",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -179,20 +189,25 @@
             "id": 1931208573,
             "lat": 40.9124005,
             "lon": 8.715039,
-            "timestamp": "2025-10-07T19:21:07Z",
-            "version": 5,
-            "changeset": 172974591,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-11-26T18:55:32Z",
+            "version": 6,
+            "changeset": 192508805,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Castelsardo",
                 "addr:postcode": "07031",
                 "addr:street": "Via Sedini",
                 "brand": "Conad City",
                 "brand:wikidata": "Q57543102",
+                "check_date": "2026-11-26",
+                "check_date:opening_hours": "2026-11-26",
                 "name": "Conad City",
+                "opening_hours": "Mo-Sa 08:00-20:00; Su 08:30-13:30",
                 "operator": "CONAD",
+                "phone": "+39 079 479098",
                 "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-city-via-sedini-snc-07031-castelsardo--008421",
                 "wheelchair": "yes"
             }
         },
@@ -201,18 +216,23 @@
             "id": 1973685935,
             "lat": 40.800292,
             "lon": 8.5744971,
-            "timestamp": "2024-05-03T16:00:35Z",
-            "version": 5,
-            "changeset": 150845042,
-            "user": "DnaX",
-            "uid": 69259,
+            "timestamp": "2026-11-26T18:56:59Z",
+            "version": 6,
+            "changeset": 192508845,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Sorso",
                 "addr:street": "Viale Marina",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
+                "check_date": "2026-11-26",
+                "check_date:opening_hours": "2026-11-26",
                 "name": "Conad",
-                "shop": "supermarket"
+                "opening_hours": "Mo-Sa 08:00-20:30; Su 08:00-13:30",
+                "phone": "+39 079 3055038",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-marina-snc-07037-sorso--004847"
             }
         },
         {
@@ -220,11 +240,11 @@
             "id": 2063363742,
             "lat": 40.7195794,
             "lon": 8.578241,
-            "timestamp": "2025-11-25T14:50:29Z",
-            "version": 6,
-            "changeset": 175114405,
-            "user": "aboc",
-            "uid": 21696131,
+            "timestamp": "2026-11-26T19:09:52Z",
+            "version": 8,
+            "changeset": 192509326,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:housenumber": "1",
@@ -233,15 +253,18 @@
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
-                "name": "Conad",
-                "opening_hours": "Mo-Sa 08:30-21:00; Su 09:00-20:30",
+                "check_date": "2026-11-26",
+                "check_date:opening_hours": "2026-11-26",
+                "level": "0",
+                "name": "Conad Superstore",
+                "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-20:30",
                 "operator": "Conad",
                 "payment:bancomat": "yes",
                 "payment:cash": "yes",
                 "payment:credit_cards": "yes",
                 "phone": "+39 079 274495",
                 "shop": "supermarket",
-                "website": "https://www.conad.it/ricerca-negozi/negozio.007879.html"
+                "website": "https://www.conad.it/ricerca-negozi/conad-superstore-via-gramsci-1-07100-sassari--007879"
             }
         },
         {
@@ -249,9 +272,9 @@
             "id": 2152040922,
             "lat": 40.7176288,
             "lon": 9.0949977,
-            "timestamp": "2026-01-18T16:06:20Z",
-            "version": 5,
-            "changeset": 177380658,
+            "timestamp": "2026-12-13T15:01:26Z",
+            "version": 6,
+            "changeset": 193238434,
             "user": "dan980",
             "uid": 1240942,
             "tags": {
@@ -263,19 +286,19 @@
                 "name": "Tamoil",
                 "operator": "Carta Gabriella",
                 "ref:mise": "30103",
-                "source": "MISE - Ministero Sviluppo Economico"
+                "source": "MISE 20261107"
             }
         },
         {
             "type": "node",
             "id": 2197936303,
-            "lat": 40.7415648,
-            "lon": 8.6738719,
-            "timestamp": "2025-10-08T18:51:30Z",
-            "version": 4,
-            "changeset": 173019149,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 40.7415502,
+            "lon": 8.6738164,
+            "timestamp": "2026-12-18T08:12:59Z",
+            "version": 5,
+            "changeset": 193452338,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Osilo",
                 "addr:housenumber": "3",
@@ -288,7 +311,8 @@
                 "fuel:diesel": "yes",
                 "name": "Q8",
                 "operator": "Casula Giovanni Gavino",
-                "ref:mise": "33686"
+                "ref:mise": "33686",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -296,20 +320,28 @@
             "id": 2273250354,
             "lat": 40.7276099,
             "lon": 8.5478278,
-            "timestamp": "2024-12-10T14:42:23Z",
-            "version": 10,
-            "changeset": 160132284,
-            "user": "damianeue",
-            "uid": 10124288,
+            "timestamp": "2026-08-06T12:34:51Z",
+            "version": 12,
+            "changeset": 187030564,
+            "user": "aboc",
+            "uid": 21696131,
             "tags": {
-                "addr:city": "Sassari",
-                "addr:housenumber": "1",
-                "addr:street": "Via Caniga",
+                "branch": "Sassari",
                 "brand": "Carrefour",
                 "brand:wikidata": "Q217599",
+                "contact:city": "Sassari",
+                "contact:housenumber": "1",
+                "contact:street": "Via Caniga",
+                "fax": "+39 0792630420",
                 "name": "Carrefour",
                 "name:en": "Carrefour",
                 "opening_hours": "Mo-Su 08:00-00:00",
+                "operator": "GS SPA",
+                "payment:apple_pay": "yes",
+                "payment:contactless": "yes",
+                "payment:mastercard": "yes",
+                "phone": "+39 0792630411",
+                "ref:vatin": "IT12683790153",
                 "shop": "supermarket",
                 "website": "https://www.carrefour.it"
             }
@@ -340,11 +372,11 @@
             "id": 2278971102,
             "lat": 40.7374111,
             "lon": 8.5359587,
-            "timestamp": "2020-10-07T18:24:32Z",
-            "version": 7,
-            "changeset": 92127607,
-            "user": "mascalzone67",
-            "uid": 1861652,
+            "timestamp": "2026-11-26T19:02:16Z",
+            "version": 9,
+            "changeset": 192509053,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:postcode": "07100",
@@ -352,15 +384,19 @@
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
-                "name": "Conad",
+                "check_date": "2026-11-26",
+                "check_date:opening_hours": "2026-11-26",
+                "name": "Spazio Conad",
+                "opening_hours": "Mo-Su 08:30-21:00",
                 "operator": "Conad",
                 "payment:bancomat": "yes",
                 "payment:cash": "yes",
                 "payment:credit_cards": "yes",
+                "phone": "+39 079 2657002",
                 "shop": "supermarket",
                 "start_date": "2020-10-08",
                 "toilets": "yes",
-                "website": "https://www.conad.it/ricerca-negozi/negozio.010113.html"
+                "website": "https://www.conad.it/ricerca-negozi/spazio-conad-viale-porto-torres-snc-07100-sassari--010113"
             }
         },
         {
@@ -368,11 +404,11 @@
             "id": 2394782793,
             "lat": 40.7181584,
             "lon": 8.5614667,
-            "timestamp": "2025-10-04T09:18:31Z",
-            "version": 5,
-            "changeset": 172822292,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-08T07:08:05Z",
+            "version": 6,
+            "changeset": 192994339,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:housenumber": "4",
@@ -384,8 +420,9 @@
                 "fuel:diesel": "yes",
                 "fuel:octane_95": "yes",
                 "name": "Q8",
-                "operator": "Nuvoli Paolo",
-                "ref:mise": "37642"
+                "operator": "Sergio Farris Motori Societ\u00e0 a Responsabilit\u00e0 Limitata Semplificata",
+                "ref:mise": "53538",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -393,31 +430,37 @@
             "id": 2416144739,
             "lat": 40.7450423,
             "lon": 8.5556709,
-            "timestamp": "2024-03-20T11:29:42Z",
-            "version": 3,
-            "changeset": 148907218,
-            "user": "Flynn_",
-            "uid": 21081459,
+            "timestamp": "2026-11-26T18:59:45Z",
+            "version": 5,
+            "changeset": 192508939,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:housenumber": "8",
+                "addr:postcode": "07100",
                 "addr:street": "Via Cristoforo Colombo",
                 "brand": "Conad City",
                 "brand:wikidata": "Q57543102",
-                "name": "Conad City",
-                "shop": "supermarket"
+                "check_date": "2026-11-26",
+                "check_date:opening_hours": "2026-11-26",
+                "name": "Conad",
+                "opening_hours": "Mo-Sa 08:00-20:30; Su 08:30-20:30",
+                "phone": "+39 079 254330",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-cristoforo-colombo-8-07100-sassari--004844"
             }
         },
         {
             "type": "node",
             "id": 2774886221,
-            "lat": 40.2755854,
-            "lon": 8.5501303,
-            "timestamp": "2025-10-04T09:19:24Z",
-            "version": 6,
-            "changeset": 172822318,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 40.2755811,
+            "lon": 8.5500935,
+            "timestamp": "2026-11-08T09:02:15Z",
+            "version": 7,
+            "changeset": 191636266,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Suni",
                 "addr:housenumber": "KM. 72+926",
@@ -431,7 +474,8 @@
                 "fuel:octane_95": "yes",
                 "name": "Tamoil",
                 "operator": "Carta Maria Grazia",
-                "ref:mise": "31475"
+                "ref:mise": "31475",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -439,11 +483,11 @@
             "id": 3057815551,
             "lat": 40.7118496,
             "lon": 8.55035,
-            "timestamp": "2021-08-01T17:12:27Z",
-            "version": 6,
-            "changeset": 108981735,
-            "user": "_Atlas_",
-            "uid": 1308756,
+            "timestamp": "2026-11-26T19:14:31Z",
+            "version": 7,
+            "changeset": 192509510,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:postcode": "07100",
@@ -451,8 +495,10 @@
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
-                "name": "Conad",
-                "opening_hours": "Mo-Sa 08:00-21:00; Su 08:30-13:30,17:00-20:30",
+                "check_date": "2026-11-26",
+                "check_date:opening_hours": "2026-11-26",
+                "name": "Conad Superstore",
+                "opening_hours": "Mo-Sa 08:00-21:00; Su 08:30-20:30",
                 "payment:bancomat": "yes",
                 "payment:cash": "yes",
                 "payment:coins": "yes",
@@ -460,7 +506,7 @@
                 "payment:debit_cards": "yes",
                 "phone": "+39 079 212420",
                 "shop": "supermarket",
-                "website": "https://www.conad.it/ricerca-negozi/negozio.008099.html"
+                "website": "https://www.conad.it/ricerca-negozi/conad-superstore-via-budapest-snc-07100-sassari--008099"
             }
         },
         {
@@ -468,11 +514,11 @@
             "id": 4209731935,
             "lat": 40.7489199,
             "lon": 8.5141185,
-            "timestamp": "2023-11-15T20:01:24Z",
-            "version": 5,
-            "changeset": 144067022,
-            "user": "toponomastica_comune_arenzano",
-            "uid": 14257573,
+            "timestamp": "2026-11-26T19:15:42Z",
+            "version": 6,
+            "changeset": 192509555,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:housenumber": "10c",
@@ -480,6 +526,7 @@
                 "addr:street": "Via Pietro Camboni",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
+                "check_date": "2026-11-26",
                 "name": "Conad",
                 "opening_hours": "Mo-Sa 07:30-20:30, Su, PH 08:30-13:30",
                 "operator": "Conad",
@@ -489,7 +536,8 @@
                 "phone": "+39 079 3027095",
                 "shop": "supermarket",
                 "source": "https://www.gdonews.it/2023/03/29/a-sassari-inaugura-il-nuovo-conad-di-via-pietro-camboni/",
-                "start_date": "2023-03-30"
+                "start_date": "2023-03-30",
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-pietro-camboni-10-c-07100-sassari--010462"
             }
         },
         {
@@ -497,18 +545,24 @@
             "id": 4209862289,
             "lat": 40.5697514,
             "lon": 8.3212406,
-            "timestamp": "2024-03-15T19:34:22Z",
-            "version": 5,
-            "changeset": 148704733,
-            "user": "Flynn_",
-            "uid": 21081459,
+            "timestamp": "2026-11-27T18:03:01Z",
+            "version": 6,
+            "changeset": 192552869,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Alghero",
+                "addr:postcode": "0741",
                 "addr:street": "Via Don Giovanni Minzoni",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
+                "check_date": "2026-11-27",
+                "check_date:opening_hours": "2026-11-27",
                 "name": "Conad",
-                "shop": "supermarket"
+                "opening_hours": "Mo-Su 08:00-21:00",
+                "phone": "+39 079 985774",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-don-minzoni-snc-07041-alghero--008585"
             }
         },
         {
@@ -516,18 +570,18 @@
             "id": 4419249248,
             "lat": 40.7275617,
             "lon": 8.5482208,
-            "timestamp": "2023-06-24T18:33:05Z",
-            "version": 6,
-            "changeset": 137731255,
-            "user": "Linfindel",
-            "uid": 12507004,
+            "timestamp": "2026-08-06T12:34:51Z",
+            "version": 7,
+            "changeset": 187030564,
+            "user": "aboc",
+            "uid": 21696131,
             "tags": {
-                "addr:city": "Sassari",
-                "addr:housenumber": "1",
-                "addr:postcode": "07100",
-                "addr:street": "Via Caniga",
                 "brand": "Decathlon",
                 "brand:wikidata": "Q509349",
+                "contact:city": "Sassari",
+                "contact:housenumber": "1",
+                "contact:postcode": "07100",
+                "contact:street": "Via Caniga",
                 "name": "Decathlon",
                 "operator": "Decathlon",
                 "shop": "sports"
@@ -538,11 +592,11 @@
             "id": 4473478475,
             "lat": 40.5497688,
             "lon": 8.3266538,
-            "timestamp": "2024-04-24T10:50:17Z",
-            "version": 4,
-            "changeset": 150439447,
-            "user": "ivanbranco",
-            "uid": 11220113,
+            "timestamp": "2026-11-27T18:02:59Z",
+            "version": 5,
+            "changeset": 192552869,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "tags": {
                 "addr:city": "Alghero",
                 "addr:housenumber": "13",
@@ -550,9 +604,13 @@
                 "addr:street": "Via Enrico Berlinguer",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
-                "name": "Conad",
+                "check_date": "2026-11-27",
+                "check_date:opening_hours": "2026-11-27",
+                "name": "Conad City",
+                "opening_hours": "Mo-Su 08:00-21:15",
+                "phone": "+39 079 9732058",
                 "shop": "supermarket",
-                "website": "https://www.conad.it/conad/home/puntivendita/dettaglio.html?idPdv=5428"
+                "website": "https://www.conad.it/ricerca-negozi/conad-city-via-berlinguer-13-07041-alghero--008423"
             }
         },
         {
@@ -581,11 +639,11 @@
             "id": 5219586849,
             "lat": 40.7124005,
             "lon": 8.5448997,
-            "timestamp": "2025-10-03T10:44:37Z",
-            "version": 6,
-            "changeset": 172784601,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-08T07:08:05Z",
+            "version": 7,
+            "changeset": 192994339,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:postcode": "07100",
@@ -599,7 +657,8 @@
                 "fuel:octane_95": "yes",
                 "name": "Q8",
                 "operator": "Servizi & Gestioni Italia S.R.L.",
-                "ref:mise": "19937"
+                "ref:mise": "19937",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -607,11 +666,11 @@
             "id": 5416218587,
             "lat": 40.6611817,
             "lon": 8.7246975,
-            "timestamp": "2025-10-03T10:45:48Z",
-            "version": 4,
-            "changeset": 172784646,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-18T15:28:40Z",
+            "version": 5,
+            "changeset": 193471339,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Ploaghe",
                 "addr:housenumber": "KM. 3+700",
@@ -624,7 +683,27 @@
                 "fuel:octane_95": "yes",
                 "name": "Tamoil",
                 "operator": "T.D.M. S.R.L.",
-                "ref:mise": "30824"
+                "ref:mise": "30824",
+                "source": "MISE 20261107"
+            }
+        },
+        {
+            "type": "node",
+            "id": 5851844370,
+            "lat": 40.9001786,
+            "lon": 9.1052259,
+            "timestamp": "2026-12-08T13:24:33Z",
+            "version": 3,
+            "changeset": 193010334,
+            "user": "dan980",
+            "uid": 1240942,
+            "tags": {
+                "amenity": "fuel",
+                "brand": "Tamoil",
+                "brand:wikidata": "Q706793",
+                "operator": "T.D.M. S.R.L.",
+                "ref:mise": "42101",
+                "source": "MISE 20261107"
             }
         },
         {
@@ -675,11 +754,11 @@
             "id": 8118353723,
             "lat": 40.7264224,
             "lon": 8.5618374,
-            "timestamp": "2025-04-20T20:51:50Z",
-            "version": 3,
-            "changeset": 165212046,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-07-08T21:10:14Z",
+            "version": 4,
+            "changeset": 185369781,
+            "user": "ivanbranco",
+            "uid": 11220113,
             "tags": {
                 "addr:city": "Sassari",
                 "addr:housenumber": "4a",
@@ -688,32 +767,9 @@
                 "brand": "Calzedonia",
                 "brand:wikidata": "Q1027874",
                 "brand:wikipedia": "en:Calzedonia",
+                "check_date": "2026-07-08",
                 "name": "Calzedonia",
                 "operator": "Calzedonia",
-                "shop": "clothes"
-            }
-        },
-        {
-            "type": "node",
-            "id": 8118353729,
-            "lat": 40.7266569,
-            "lon": 8.5615303,
-            "timestamp": "2025-04-21T08:12:20Z",
-            "version": 2,
-            "changeset": 165225210,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "tags": {
-                "addr:city": "Sassari",
-                "addr:housenumber": "9",
-                "addr:postcode": "07100",
-                "addr:street": "Via Luigi Luzzatti",
-                "brand": "Intimissimi",
-                "brand:wikidata": "Q305404",
-                "brand:wikipedia": "en:Intimissimi",
-                "clothes": "underwear",
-                "name": "Intimissimi",
-                "operator": "Intimissimi",
                 "shop": "clothes"
             }
         },
@@ -765,11 +821,11 @@
             "id": 9877578139,
             "lat": 40.5870649,
             "lon": 9.0013852,
-            "timestamp": "2025-10-05T08:48:41Z",
-            "version": 3,
-            "changeset": 172858555,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-08T14:36:53Z",
+            "version": 4,
+            "changeset": 193014216,
+            "user": "dan980",
+            "uid": 1240942,
             "tags": {
                 "addr:city": "Ozieri",
                 "addr:housenumber": "2",
@@ -783,7 +839,7 @@
                 "name": "Tamoil",
                 "operator": "Tamoil Sanna Mariarosa",
                 "ref:mise": "16288",
-                "source": "MISE - Ministero Sviluppo Economico"
+                "source": "MISE 20261107"
             }
         },
         {
@@ -894,11 +950,11 @@
             "id": 11241166641,
             "lat": 40.5587924,
             "lon": 8.3140645,
-            "timestamp": "2025-10-08T18:55:29Z",
-            "version": 5,
-            "changeset": 173019284,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-03T21:52:09Z",
+            "version": 8,
+            "changeset": 192816277,
+            "user": "fick89",
+            "uid": 1781586,
             "tags": {
                 "addr:city": "Alghero",
                 "addr:housenumber": "1-2-3A",
@@ -906,10 +962,13 @@
                 "addr:street": "Piazza Municipio",
                 "brand": "Tezenis",
                 "brand:wikidata": "Q28056374",
-                "check_date": "2024-09-14",
+                "check_date": "2026-07-06",
                 "clothes": "women;underwear;swimwear;men;children",
+                "mobile": "+393755050001",
                 "name": "Tezenis",
-                "shop": "clothes"
+                "opening_hours": "Mo-Su 10:00-20:30",
+                "shop": "clothes",
+                "website": "https://www.tezenis.com/it/negozi/sardegna/sassari/alghero_alghero_piazza_municipio_1-2-3a/TD68.html"
             }
         },
         {
@@ -917,19 +976,22 @@
             "id": 11241167040,
             "lat": 40.5588771,
             "lon": 8.313566,
-            "timestamp": "2025-09-14T09:38:09Z",
-            "version": 4,
-            "changeset": 171907709,
-            "user": "dan980",
-            "uid": 1240942,
+            "timestamp": "2026-12-02T23:13:00Z",
+            "version": 5,
+            "changeset": 192774086,
+            "user": "fick89",
+            "uid": 1781586,
             "tags": {
                 "addr:city": "Alghero",
+                "addr:housenumber": "28/34",
                 "addr:postcode": "07041",
-                "addr:street": "Via Carlo Alberto di Savoia",
+                "addr:street": "Via Roma",
+                "branch": "Alghero Via Roma 28/34",
                 "brand": "Intimissimi",
                 "brand:wikidata": "Q305404",
                 "clothes": "underwear",
                 "name": "Intimissimi",
+                "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-13:00, 16:00-20:00",
                 "operator": "Intimissimi",
                 "shop": "clothes"
             }
@@ -969,11 +1031,11 @@
             "id": 13232816739,
             "lat": 40.5781202,
             "lon": 8.3212233,
-            "timestamp": "2026-02-20T07:44:43Z",
-            "version": 6,
-            "changeset": 178806453,
-            "user": "Comino",
-            "uid": 6794624,
+            "timestamp": "2026-07-02T15:50:46Z",
+            "version": 8,
+            "changeset": 184984097,
+            "user": "mueschel",
+            "uid": 616774,
             "tags": {
                 "addr:city": "Alghero",
                 "addr:housenumber": "8",
@@ -989,7 +1051,6 @@
                 "operator": "Antonio",
                 "payment:lightning": "yes",
                 "payment:lightning_contactless": "yes",
-                "payment:onchain": "no",
                 "phone": "+44 7488911525",
                 "rooms": "2",
                 "tourism": "guest_house",
@@ -1106,26 +1167,154 @@
             "id": 13528315182,
             "lat": 40.5589445,
             "lon": 8.3135591,
-            "timestamp": "2026-02-06T07:56:45Z",
-            "version": 1,
-            "changeset": 178173091,
-            "user": "thetornado76",
-            "uid": 1624486,
+            "timestamp": "2026-12-02T23:13:00Z",
+            "version": 2,
+            "changeset": 192774086,
+            "user": "fick89",
+            "uid": 1781586,
             "tags": {
+                "addr:city": "Alghero",
+                "addr:housenumber": "14",
+                "addr:postcode": "07041",
+                "addr:street": "Via Carlo Alberto di Savoia",
+                "branch": "Alghero, via Carlo Alberto, 14",
                 "brand": "Calzedonia",
                 "brand:wikidata": "Q1027874",
                 "name": "Calzedonia",
+                "opening_hours": "Mo-Sa 10:00-13:00, 16:00-20:00; Su 11:00-13:00, 16:00-20:00",
+                "phone": "+39079974903",
+                "shop": "clothes",
+                "website": "https://www.calzedonia.com/it/negozi/sardegna/sassari/alghero_via_carlo_alberto_14/CC49.html"
+            }
+        },
+        {
+            "type": "node",
+            "id": 13980820212,
+            "lat": 40.5711534,
+            "lon": 8.3413055,
+            "timestamp": "2026-07-01T15:20:38Z",
+            "version": 1,
+            "changeset": 184920820,
+            "user": "aboc",
+            "uid": 21696131,
+            "tags": {
+                "brand": "Trony",
+                "brand:wikidata": "Q3999692",
+                "name": "Trony",
+                "shop": "electronics"
+            }
+        },
+        {
+            "type": "node",
+            "id": 13998498721,
+            "lat": 40.9137737,
+            "lon": 8.712845,
+            "timestamp": "2026-07-08T21:09:30Z",
+            "version": 1,
+            "changeset": 185369742,
+            "user": "ivanbranco",
+            "uid": 11220113,
+            "tags": {
+                "brand": "Mondadori",
+                "brand:wikidata": "Q85355",
+                "name": "Mondadori",
+                "shop": "books"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14106139648,
+            "lat": 40.5760728,
+            "lon": 8.3147438,
+            "timestamp": "2026-08-19T19:40:48Z",
+            "version": 1,
+            "changeset": 187709786,
+            "user": "Pavol33",
+            "uid": 15262530,
+            "tags": {
+                "brand": "Decathlon",
+                "brand:wikidata": "Q509349",
+                "name": "Decathlon",
+                "shop": "sports",
+                "source": "survey"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14241783448,
+            "lat": 40.9004418,
+            "lon": 9.1045261,
+            "timestamp": "2026-10-02T07:25:14Z",
+            "version": 1,
+            "changeset": 189862156,
+            "user": "Gattinoblu",
+            "uid": 24589183,
+            "tags": {
+                "brand": "OVS",
+                "brand:wikidata": "Q2042514",
+                "name": "OVS",
                 "shop": "clothes"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14358645757,
+            "lat": 40.6929448,
+            "lon": 8.6204453,
+            "timestamp": "2026-12-14T19:17:25Z",
+            "version": 2,
+            "changeset": 193298276,
+            "user": "dan980",
+            "uid": 1240942,
+            "tags": {
+                "amenity": "fuel",
+                "brand": "Tamoil",
+                "brand:wikidata": "Q706793",
+                "brand:wikipedia": "en:Tamoil",
+                "fuel:diesel": "yes",
+                "fuel:lpg": "yes",
+                "fuel:octane_95": "yes",
+                "name": "Tamoil",
+                "operator": "T.D.M. S.R.L.",
+                "ref:mise": "56775",
+                "source": "MISE 20261107"
+            }
+        },
+        {
+            "type": "way",
+            "id": 279214357,
+            "timestamp": "2026-11-24T16:02:28Z",
+            "version": 4,
+            "changeset": 192411529,
+            "user": "Derek Kalgan",
+            "uid": 24799842,
+            "nodes": [
+                2834459424,
+                2834459447,
+                2834458593,
+                2834456725,
+                2834458156,
+                2834461232,
+                2834460774,
+                2834460743,
+                2834459424
+            ],
+            "tags": {
+                "brand": "Conad",
+                "brand:wikidata": "Q639075",
+                "building": "retail",
+                "name": "Conad",
+                "shop": "supermarket"
             }
         },
         {
             "type": "way",
             "id": 279269098,
-            "timestamp": "2024-11-09T18:10:08Z",
-            "version": 5,
-            "changeset": 158944483,
-            "user": "aboc",
-            "uid": 21696131,
+            "timestamp": "2026-11-27T18:03:00Z",
+            "version": 6,
+            "changeset": 192552869,
+            "user": "PrUsT2",
+            "uid": 23926999,
             "nodes": [
                 2314320415,
                 9978671265,
@@ -1139,43 +1328,18 @@
             ],
             "tags": {
                 "addr:city": "Alghero",
+                "addr:postcode": "0741",
                 "addr:street": "Via Giuseppe Mazzini",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
                 "building": "retail",
+                "check_date": "2026-11-27",
                 "name": "Conad",
                 "opening_hours": "Mo-Su 08:00-21:00",
                 "operator": "CONAD Soc. Coop.",
-                "shop": "supermarket"
-            }
-        },
-        {
-            "type": "way",
-            "id": 279272456,
-            "timestamp": "2025-10-08T18:56:17Z",
-            "version": 3,
-            "changeset": 173019313,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "nodes": [
-                2834893317,
-                2834893166,
-                2834893183,
-                2834893124,
-                2834893508,
-                2834893550,
-                2834893567,
-                2834893921,
-                2834893317
-            ],
-            "tags": {
-                "addr:city": "Alghero",
-                "addr:postcode": "07041",
-                "brand": "Trony",
-                "brand:wikidata": "Q3999692",
-                "building": "yes",
-                "name": "Trony",
-                "shop": "electronics"
+                "phone": "+39 079 9893103",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-via-mazzini-snc-07041-alghero--007003"
             }
         },
         {
@@ -1208,42 +1372,12 @@
         },
         {
             "type": "way",
-            "id": 304093022,
-            "timestamp": "2022-04-21T09:46:23Z",
-            "version": 6,
-            "changeset": 119991966,
-            "user": "Fabiano Peddis",
-            "uid": 1096017,
-            "nodes": [
-                3086105639,
-                3086105640,
-                228271117,
-                3086105641,
-                3086105639
-            ],
-            "tags": {
-                "amenity": "fuel",
-                "brand": "Tamoil",
-                "brand:wikidata": "Q706793",
-                "brand:wikipedia": "en:Tamoil",
-                "building": "roof",
-                "fuel:diesel": "yes",
-                "fuel:lpg": "yes",
-                "fuel:octane_95": "yes",
-                "layer": "1",
-                "name": "Tamoil",
-                "operator": "Centro Tamoil di Zidda Alessandro",
-                "ref:mise": "30778"
-            }
-        },
-        {
-            "type": "way",
             "id": 548950934,
-            "timestamp": "2022-10-08T14:13:38Z",
-            "version": 4,
-            "changeset": 127204301,
-            "user": "\u3071 \u3061\u3083\u306b",
-            "uid": 16256289,
+            "timestamp": "2026-12-15T18:07:03Z",
+            "version": 5,
+            "changeset": 193341595,
+            "user": "dan980",
+            "uid": 1240942,
             "nodes": [
                 5302952476,
                 5302952475,
@@ -1260,18 +1394,19 @@
                 "fuel:octane_95": "yes",
                 "layer": "1",
                 "name": "Tamoil",
-                "operator": "Chesseddu Antonio",
-                "ref:mise": "17125"
+                "operator": "T.D.M. S.R.L.",
+                "ref:mise": "56288",
+                "source": "MISE 20261107"
             }
         },
         {
             "type": "way",
             "id": 548950938,
-            "timestamp": "2022-10-08T14:13:38Z",
-            "version": 4,
-            "changeset": 127204301,
-            "user": "\u3071 \u3061\u3083\u306b",
-            "uid": 16256289,
+            "timestamp": "2026-12-15T18:07:03Z",
+            "version": 5,
+            "changeset": 193341595,
+            "user": "dan980",
+            "uid": 1240942,
             "nodes": [
                 5302952493,
                 5302952492,
@@ -1288,46 +1423,19 @@
                 "fuel:octane_95": "yes",
                 "layer": "1",
                 "name": "Q8",
-                "operator": "Fratelli Soro S.N.C.di Soro Giuseppe & C. Che Puo' Agire Sotto La sigla Fratelli Soro Snc",
-                "ref:mise": "26778"
-            }
-        },
-        {
-            "type": "way",
-            "id": 560282877,
-            "timestamp": "2022-08-30T20:59:43Z",
-            "version": 4,
-            "changeset": 125587109,
-            "user": "\u3071 \u3061\u3083\u306b",
-            "uid": 16256289,
-            "nodes": [
-                5403241743,
-                5403241741,
-                3057815619,
-                5403241742,
-                5403241743
-            ],
-            "tags": {
-                "amenity": "fuel",
-                "brand": "Q8",
-                "brand:wikidata": "Q1634762",
-                "building": "roof",
-                "fuel:diesel": "yes",
-                "fuel:octane_95": "yes",
-                "layer": "1",
-                "name": "Q8",
-                "operator": "Irventi S.N.C. di Leonardo Ruda e Caterina Ruda",
-                "ref:mise": "25499"
+                "operator": "Soro Antonio Maria",
+                "ref:mise": "61399",
+                "source": "MISE 20261107"
             }
         },
         {
             "type": "way",
             "id": 1017462088,
-            "timestamp": "2025-10-25T17:22:41Z",
-            "version": 3,
-            "changeset": 173765889,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-13T09:11:00Z",
+            "version": 4,
+            "changeset": 193225059,
+            "user": "dan980",
+            "uid": 1240942,
             "nodes": [
                 9384579408,
                 9384579409,
@@ -1344,17 +1452,20 @@
                 "brand": "Tamoil",
                 "brand:wikidata": "Q706793",
                 "brand:wikipedia": "en:Tamoil",
-                "name": "Tamoil"
+                "name": "Tamoil",
+                "operator": "Distributore Di Carburanti&Lubrificanti Tamoil di Chessa Pier Pao Lo",
+                "ref:mise": "32425",
+                "source": "MISE 20261107"
             }
         },
         {
             "type": "way",
             "id": 1306743178,
-            "timestamp": "2025-10-10T11:09:55Z",
-            "version": 2,
-            "changeset": 173088962,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-12-07T14:32:35Z",
+            "version": 3,
+            "changeset": 192967204,
+            "user": "dan980",
+            "uid": 1240942,
             "nodes": [
                 12101934302,
                 12101934303,
@@ -1369,7 +1480,6 @@
             "tags": {
                 "addr:city": "Sassari",
                 "amenity": "fuel",
-                "area": "yes",
                 "automated": "yes",
                 "brand": "Tamoil",
                 "brand:wikidata": "Q706793",
@@ -1379,16 +1489,17 @@
                 "fuel_service": "full",
                 "landuse": "retail",
                 "name": "Tamoil",
-                "operator": "Centro Tamoil di Zidda Alessandro",
-                "ref:mise": "17491"
+                "operator": "T.D.M. S.R.L.",
+                "ref:mise": "62606",
+                "source": "MISE 20261107"
             }
         },
         {
             "type": "way",
             "id": 1453594670,
-            "timestamp": "2025-11-25T14:50:29Z",
-            "version": 1,
-            "changeset": 175114405,
+            "timestamp": "2026-11-07T15:04:09Z",
+            "version": 3,
+            "changeset": 191608762,
             "user": "aboc",
             "uid": 21696131,
             "nodes": [
@@ -1407,15 +1518,16 @@
                 4476196799
             ],
             "tags": {
-                "addr:city": "Sassari",
-                "addr:housenumber": "2",
-                "addr:postcode": "07100",
-                "addr:street": "Via Nenni",
                 "check_date": "2024-03-12",
+                "contact:city": "Sassari",
                 "contact:facebook": "https://www.facebook.com/hotelmarini",
+                "contact:housenumber": "2",
+                "contact:postcode": "07100",
+                "contact:street": "Via Nenni",
                 "currency:XBT": "yes",
                 "description": "Hote, ristorante, centro congressi, parcheggio.",
                 "email": "info@hotelmarini.com",
+                "landuse": "commercial",
                 "name": "Hotel Marini",
                 "phone": "+39 079 277282",
                 "tourism": "hotel",

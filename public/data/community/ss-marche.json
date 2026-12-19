@@ -72,9 +72,9 @@
             "id": 227870910,
             "lat": 43.5855232,
             "lon": 13.3415569,
-            "timestamp": "2023-01-02T16:19:44Z",
-            "version": 10,
-            "changeset": 130794292,
+            "timestamp": "2026-06-22T22:37:20Z",
+            "version": 11,
+            "changeset": 184451926,
             "user": "totera",
             "uid": 123412,
             "tags": {
@@ -85,11 +85,13 @@
                 "brand": "Q8",
                 "brand:wikidata": "Q1634762",
                 "brand:wikipedia": "en:Kuwait Petroleum Corporation",
+                "check_date": "2026-06-23",
                 "fuel:diesel": "yes",
                 "fuel:octane_95": "yes",
-                "name": "Q8",
-                "operator": "Servizi & Gestioni Italia S.R.L.",
-                "ref:mise": "23429"
+                "name": "Q8 easy",
+                "operator": "Servizi & Gestioni Italia S.r.l.",
+                "ref:mise": "23429",
+                "self_service": "only"
             }
         },
         {
@@ -431,31 +433,6 @@
         },
         {
             "type": "node",
-            "id": 762937564,
-            "lat": 43.618122,
-            "lon": 13.5116551,
-            "timestamp": "2024-09-22T10:37:09Z",
-            "version": 5,
-            "changeset": 156944910,
-            "user": "Robot8A",
-            "uid": 393359,
-            "tags": {
-                "addr:city": "Ancona",
-                "addr:housenumber": "52",
-                "addr:postcode": "60121",
-                "addr:street": "Corso Giuseppe Garibaldi",
-                "brand": "Tezenis",
-                "brand:wikidata": "Q28056374",
-                "clothes": "women;underwear;swimwear;men;children",
-                "name": "Tezenis",
-                "operator": "Emmeti S.r.l.s.",
-                "phone": "+39 071 200942",
-                "ref:vatin": "IT02653190427",
-                "shop": "clothes"
-            }
-        },
-        {
-            "type": "node",
             "id": 762937571,
             "lat": 43.6171227,
             "lon": 13.5158342,
@@ -604,6 +581,31 @@
         },
         {
             "type": "node",
+            "id": 762937625,
+            "lat": 43.6186363,
+            "lon": 13.5105116,
+            "timestamp": "2026-08-03T15:24:08Z",
+            "version": 7,
+            "changeset": 186876686,
+            "user": "totera",
+            "uid": 123412,
+            "tags": {
+                "addr:city": "Ancona",
+                "addr:housenumber": "15",
+                "addr:postcode": "60121",
+                "addr:street": "Corso Giuseppe Garibaldi",
+                "brand": "Tezenis",
+                "brand:wikidata": "Q28056374",
+                "check_date": "2026-08-03",
+                "clothes": "women;underwear;swimwear;men;children",
+                "name": "Tezenis",
+                "old_amenity": "bank",
+                "old_name": "Carige",
+                "shop": "clothes"
+            }
+        },
+        {
+            "type": "node",
             "id": 835642995,
             "lat": 43.5312591,
             "lon": 13.6009336,
@@ -634,9 +636,9 @@
             "id": 893969257,
             "lat": 43.564538,
             "lon": 13.5114443,
-            "timestamp": "2025-04-10T17:41:27Z",
-            "version": 12,
-            "changeset": 164780607,
+            "timestamp": "2026-08-03T13:12:11Z",
+            "version": 13,
+            "changeset": 186870221,
             "user": "totera",
             "uid": 123412,
             "tags": {
@@ -647,7 +649,7 @@
                 "brand": "MediaWorld",
                 "brand:wikidata": "Q2381223",
                 "name": "MediaWorld",
-                "opening_hours": "Mo-Su 09:30-20:30",
+                "opening_hours": "Mo-Sa 09:30-20:00; Su 10:00-20:00",
                 "operator": "MediaMarket S.p.A. con Socio Unico",
                 "ref": "66",
                 "ref:vatin": "IT02630120166",
@@ -660,11 +662,11 @@
             "id": 893975167,
             "lat": 43.5522916,
             "lon": 13.512835,
-            "timestamp": "2024-12-31T17:38:30Z",
-            "version": 7,
-            "changeset": 160842811,
-            "user": "mpbin",
-            "uid": 21850090,
+            "timestamp": "2026-12-13T17:46:25Z",
+            "version": 9,
+            "changeset": 193245079,
+            "user": "jeawrong",
+            "uid": 179966,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "7",
@@ -673,12 +675,16 @@
                 "brand": "Unieuro",
                 "brand:wikidata": "Q4004687",
                 "brand:wikipedia": "en:Unieuro",
-                "check_date": "2024-11-22",
+                "check_date": "2026-11-30",
                 "check_date:opening_hours": "2024-11-22",
+                "level": "0",
                 "name": "Unieuro",
                 "old_name": "Marco Polo Expert",
                 "opening_hours": "Mo-Su 09:30-20:00",
                 "operator": "Unieuro S.p.A.",
+                "payment:cash": "yes",
+                "payment:credit_cards": "yes",
+                "payment:debit_cards": "yes",
                 "shop": "electronics",
                 "wheelchair": "yes"
             }
@@ -688,11 +694,11 @@
             "id": 1260345472,
             "lat": 43.6076554,
             "lon": 13.4544666,
-            "timestamp": "2025-09-20T17:05:12Z",
-            "version": 5,
-            "changeset": 172215189,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-02T14:10:38Z",
+            "version": 6,
+            "changeset": 188421602,
+            "user": "Explorer0999",
+            "uid": 19710820,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -707,7 +713,8 @@
                 "opening_hours": "Mo-Sa 08:00-20:00; Su 09:00-13:00,17:00-20:00",
                 "phone": "+39 071 2181089",
                 "shop": "supermarket",
-                "website": "https://www.conad.it/ricerca-negozi/negozio.009862.html"
+                "website": "https://www.conad.it/ricerca-negozi/negozio.009862.html",
+                "wheelchair": "yes"
             }
         },
         {
@@ -715,11 +722,11 @@
             "id": 1268117617,
             "lat": 43.4890684,
             "lon": 13.4934801,
-            "timestamp": "2025-10-05T08:02:16Z",
-            "version": 5,
-            "changeset": 172857007,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "timestamp": "2026-08-15T15:15:14Z",
+            "version": 6,
+            "changeset": 187493759,
+            "user": "wheelmap_visitor",
+            "uid": 290680,
             "tags": {
                 "addr:city": "Osimo",
                 "addr:housenumber": "16",
@@ -731,7 +738,8 @@
                 "name": "Conad",
                 "old_name": "Simply Market",
                 "phone": "+39 071 7133512",
-                "shop": "supermarket"
+                "shop": "supermarket",
+                "wheelchair": "yes"
             }
         },
         {
@@ -1051,11 +1059,11 @@
             "id": 2292455689,
             "lat": 43.2907423,
             "lon": 13.4330858,
-            "timestamp": "2024-12-06T05:17:03Z",
-            "version": 4,
-            "changeset": 159980704,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-20T09:17:24Z",
+            "version": 5,
+            "changeset": 189287014,
+            "user": "toponomastica_comune_arenzano",
+            "uid": 14257573,
             "tags": {
                 "addr:city": "Macerata",
                 "addr:housenumber": "43",
@@ -1063,10 +1071,10 @@
                 "addr:street": "Via Ignazio Silone",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
+                "contact:phone": "+39 0733 31619",
                 "name": "Conad",
                 "old_name": "SMA",
                 "opening_hours": "Mo-Sa 08:00-20:00; Su 08:30-13:00",
-                "phone": "+39 0733 31619",
                 "shop": "supermarket",
                 "website": "https://www.conad.it/ricerca-negozi/conad-via-ignazio-silone-43-62100-macerata--009739"
             }
@@ -1176,17 +1184,17 @@
             "id": 2815535801,
             "lat": 43.2223741,
             "lon": 13.3343341,
-            "timestamp": "2020-11-01T08:33:19Z",
-            "version": 2,
-            "changeset": 93361787,
-            "user": "mascalzone67",
-            "uid": 1861652,
+            "timestamp": "2026-12-05T07:16:37Z",
+            "version": 3,
+            "changeset": 192871689,
+            "user": "f_gonella",
+            "uid": 8716397,
             "tags": {
                 "addr:city": "Tolentino",
                 "addr:country": "IT",
                 "addr:housename": "Centro commerciale \"La Rancia\"",
+                "addr:place": "Contrada Cisterna",
                 "addr:postcode": "62029",
-                "addr:street": "Contrada Cisterna",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
@@ -1305,9 +1313,9 @@
             "id": 3143447361,
             "lat": 43.6291167,
             "lon": 13.3974755,
-            "timestamp": "2024-07-09T08:15:12Z",
-            "version": 5,
-            "changeset": 153733456,
+            "timestamp": "2026-08-30T00:04:54Z",
+            "version": 6,
+            "changeset": 188222941,
             "user": "totera",
             "uid": 123412,
             "tags": {
@@ -1317,7 +1325,7 @@
                 "addr:street": "Via Nino Bixio",
                 "brand": "Conad City",
                 "brand:wikidata": "Q57543102",
-                "check_date": "2024-07-09",
+                "check_date": "2026-08-30",
                 "name": "Conad City",
                 "old_name": "Punto Simply",
                 "operator": "Tuttofrutta Soc.Coop.",
@@ -1379,27 +1387,6 @@
                 "name": "Decathlon",
                 "operator": "Decathlon",
                 "shop": "sports"
-            }
-        },
-        {
-            "type": "node",
-            "id": 3256308559,
-            "lat": 43.5201098,
-            "lon": 13.2392931,
-            "timestamp": "2020-06-02T00:17:41Z",
-            "version": 3,
-            "changeset": 86067238,
-            "user": "totera",
-            "uid": 123412,
-            "tags": {
-                "addr:city": "Jesi",
-                "addr:postcode": "60035",
-                "addr:street": "Corso Giacomo Matteotti",
-                "brand": "Tezenis",
-                "brand:wikidata": "Q28056374",
-                "name": "Tezenis",
-                "phone": "+39 0731 205137",
-                "shop": "clothes"
             }
         },
         {
@@ -1625,33 +1612,6 @@
         },
         {
             "type": "node",
-            "id": 4340538433,
-            "lat": 43.6187942,
-            "lon": 13.511185,
-            "timestamp": "2026-04-20T17:13:45Z",
-            "version": 9,
-            "changeset": 181593939,
-            "user": "Neonkaaaaa",
-            "uid": 9660877,
-            "tags": {
-                "addr:city": "Ancona",
-                "addr:housenumber": "29",
-                "addr:postcode": "60121",
-                "addr:street": "Corso Giuseppe Mazzini",
-                "brand": "Mondadori",
-                "brand:wikidata": "Q85355",
-                "check_date:opening_hours": "2026-04-20",
-                "name": "Libreria Gulliver Mondadori",
-                "opening_hours": "Mo-Su 09:00-20:00",
-                "phone": "+39 071 53215",
-                "ref:vatin": "IT02681770406",
-                "shop": "books",
-                "website": "https://www.mondadoristore.it/negozi/punti-vendita/Mondadori-Bookstore-Ancona-Mazzini/1117/",
-                "wheelchair": "limited"
-            }
-        },
-        {
-            "type": "node",
             "id": 4770534421,
             "lat": 43.2656779,
             "lon": 13.3482256,
@@ -1722,6 +1682,34 @@
         },
         {
             "type": "node",
+            "id": 5017083215,
+            "lat": 43.4714001,
+            "lon": 13.3142321,
+            "timestamp": "2026-12-15T00:07:29Z",
+            "version": 6,
+            "changeset": 193306419,
+            "user": "totera",
+            "uid": 123412,
+            "tags": {
+                "addr:city": "Santa Maria Nuova",
+                "addr:postcode": "60030",
+                "addr:street": "Via Pradellona",
+                "amenity": "fuel",
+                "brand": "Tamoil",
+                "brand:wikidata": "Q706793",
+                "fuel:cng": "yes",
+                "fuel:diesel": "yes",
+                "fuel:octane_95": "yes",
+                "name": "Area di Servizio Pradellona",
+                "nohousenumber": "yes",
+                "opening_hours": "24/7",
+                "operator": "Area di Servizio Pradellona Snc",
+                "ref:mise": "40563",
+                "self_service": "yes"
+            }
+        },
+        {
+            "type": "node",
             "id": 5031195828,
             "lat": 43.8186234,
             "lon": 12.992404,
@@ -1750,9 +1738,9 @@
             "id": 5052344579,
             "lat": 43.6174211,
             "lon": 13.5152029,
-            "timestamp": "2025-11-01T01:08:10Z",
-            "version": 9,
-            "changeset": 174043296,
+            "timestamp": "2026-10-09T21:50:07Z",
+            "version": 10,
+            "changeset": 190274836,
             "user": "totera",
             "uid": 123412,
             "tags": {
@@ -1763,10 +1751,11 @@
                 "brand": "H&M",
                 "brand:wikidata": "Q188326",
                 "brand:wikipedia": "en:H&M",
-                "check_date": "2025-10-17",
+                "check_date": "2026-10-09",
                 "name": "H&M",
                 "opening_hours": "Mo-Sa 09:30-20:00; Su 10:00-20:00",
                 "operator": "H&M Hennes & Mauritz S.R.L",
+                "ref": "IT0502",
                 "ref:vatin": "IT03269110965",
                 "shop": "clothes",
                 "wheelchair": "yes"
@@ -2107,11 +2096,11 @@
             "id": 5856461916,
             "lat": 43.2910394,
             "lon": 13.729037,
-            "timestamp": "2022-09-30T10:53:19Z",
-            "version": 5,
-            "changeset": 126817855,
-            "user": "Flight777",
-            "uid": 9925732,
+            "timestamp": "2026-12-05T18:24:44Z",
+            "version": 12,
+            "changeset": 192894670,
+            "user": "\u0110uro Ji\u0159\u00ed",
+            "uid": 14617702,
             "tags": {
                 "addr:city": "Civitanova Marche",
                 "addr:housenumber": "67",
@@ -2120,13 +2109,18 @@
                 "amenity": "fuel",
                 "brand": "Tamoil",
                 "brand:wikidata": "Q706793",
+                "changing_table": "no",
+                "compressed_air": "yes",
                 "fuel:cng": "yes",
                 "fuel:diesel": "yes",
                 "fuel:lpg": "yes",
                 "fuel:octane_95": "yes",
                 "name": "Tamoil",
                 "operator": "Autobella di Benedetti Goffredo e Latini S.A.S.",
-                "ref:mise": "12378"
+                "ref:mise": "12378",
+                "self_service": "yes",
+                "valves": "schrader",
+                "wheelchair": "yes"
             }
         },
         {
@@ -2183,11 +2177,11 @@
             "id": 6041313672,
             "lat": 43.2883639,
             "lon": 13.7361783,
-            "timestamp": "2025-01-03T10:48:31Z",
-            "version": 9,
-            "changeset": 160942576,
-            "user": "mpbin",
-            "uid": 21850090,
+            "timestamp": "2026-12-05T16:08:24Z",
+            "version": 10,
+            "changeset": 192890286,
+            "user": "\u0110uro Ji\u0159\u00ed",
+            "uid": 14617702,
             "tags": {
                 "addr:city": "Porto Sant'Elpidio",
                 "addr:housenumber": "41",
@@ -2196,11 +2190,11 @@
                 "brand": "Decathlon",
                 "brand:wikidata": "Q509349",
                 "brand:wikipedia": "en:Decathlon (retailer)",
+                "check_date": "2026-12-05",
                 "name": "Decathlon",
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "operator": "Decathlon",
                 "shop": "sports",
-                "survey:date": "2023-11-15",
                 "website": "https://www.decathlon.it/",
                 "wheelchair": "yes"
             }
@@ -2258,9 +2252,9 @@
             "id": 6399647073,
             "lat": 43.5524665,
             "lon": 13.5142778,
-            "timestamp": "2026-05-10T10:52:28Z",
-            "version": 5,
-            "changeset": 182460406,
+            "timestamp": "2026-10-03T09:20:31Z",
+            "version": 8,
+            "changeset": 189917541,
             "user": "totera",
             "uid": 123412,
             "tags": {
@@ -2270,12 +2264,19 @@
                 "addr:street": "Via Franco Scataglini",
                 "brand": "OVS",
                 "brand:wikidata": "Q2042514",
-                "check_date": "2026-05-09",
+                "check_date": "2026-10-03",
+                "check_date:opening_hours": "2026-05-20",
                 "local_ref": "n36",
                 "name": "OVS",
                 "old_name": "King Sport;Intersport",
                 "old_shop": "sports",
-                "shop": "clothes"
+                "opening_hours": "Mo-Su 09:00-20:30",
+                "operator": "GKR Srl",
+                "phone": "+39 071 2362240",
+                "ref": "9087",
+                "ref:vatin": "IT11984370962",
+                "shop": "clothes",
+                "wheelchair": "limited"
             }
         },
         {
@@ -2283,11 +2284,11 @@
             "id": 6399647074,
             "lat": 43.5528092,
             "lon": 13.5141562,
-            "timestamp": "2026-03-05T15:26:22Z",
-            "version": 4,
-            "changeset": 179401906,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-26T15:56:12Z",
+            "version": 5,
+            "changeset": 189595251,
+            "user": "Neonkaaaaa",
+            "uid": 9660877,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -2305,7 +2306,8 @@
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "phone": "+39 071 9759166",
                 "shop": "shoes",
-                "website": "https://stores.footlocker.it/it/it-57/ancona/unit-41-conero-sc-57_31_06289.html"
+                "website": "https://stores.footlocker.it/it/it-57/ancona/unit-41-conero-sc-57_31_06289.html",
+                "wheelchair": "limited"
             }
         },
         {
@@ -2399,17 +2401,17 @@
             "id": 9551940924,
             "lat": 43.605797,
             "lon": 13.4877366,
-            "timestamp": "2023-10-27T13:00:04Z",
-            "version": 6,
-            "changeset": 143210467,
-            "user": "b-jazz-bot",
-            "uid": 9451067,
+            "timestamp": "2026-10-23T14:26:52Z",
+            "version": 7,
+            "changeset": 190932446,
+            "user": "totera",
+            "uid": 123412,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "85",
                 "addr:postcode": "60126",
                 "addr:street": "Via Flaminia",
-                "check_date": "2023-09-04",
+                "check_date": "2026-10-23",
                 "currency:XBT": "yes",
                 "description": "Attivit\u00e0 di servizi per organizzazione di eventi e feste. Disponibilit\u00e0 di un configuratore online utile per chi sta cercando location o profili quali deejay, fotografi, animazione e tutto ci\u00f2 che comprende il mondo delle feste private.",
                 "email": "info@mypartyevents.it",
@@ -2672,39 +2674,19 @@
         },
         {
             "type": "node",
-            "id": 11351377005,
-            "lat": 43.2875203,
-            "lon": 13.735028,
-            "timestamp": "2025-10-23T18:48:35Z",
-            "version": 6,
-            "changeset": 173688326,
-            "user": "btcitnet",
-            "uid": 22525435,
-            "tags": {
-                "addr:city": "Porto Sant'Elpidio",
-                "addr:postcode": "63821",
-                "addr:street": "Via Mare del Nord",
-                "brand": "Bottega Verde",
-                "brand:wikidata": "Q894870",
-                "name": "Bottega Verde",
-                "opening_hours": "Mo-Su 09:00-20:30",
-                "shop": "cosmetics",
-                "wheelchair": "yes"
-            }
-        },
-        {
-            "type": "node",
             "id": 11351377009,
-            "lat": 43.2873935,
-            "lon": 13.7357871,
-            "timestamp": "2023-11-16T17:01:26Z",
-            "version": 5,
-            "changeset": 144104797,
-            "user": "totera",
-            "uid": 123412,
+            "lat": 43.2875853,
+            "lon": 13.7355998,
+            "timestamp": "2026-12-05T17:10:24Z",
+            "version": 8,
+            "changeset": 192892416,
+            "user": "\u0110uro Ji\u0159\u00ed",
+            "uid": 14617702,
             "tags": {
+                "air_conditioning": "yes",
                 "brand": "Upim",
                 "brand:wikidata": "Q1414836",
+                "check_date": "2026-12-05",
                 "name": "Upim",
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "shop": "department_store",
@@ -2716,30 +2698,32 @@
             "id": 11351377013,
             "lat": 43.2874254,
             "lon": 13.7348138,
-            "timestamp": "2025-01-14T12:01:07Z",
-            "version": 5,
-            "changeset": 161342515,
-            "user": "DnaX",
-            "uid": 69259,
+            "timestamp": "2026-12-05T18:52:40Z",
+            "version": 7,
+            "changeset": 192894691,
+            "user": "\u0110uro Ji\u0159\u00ed",
+            "uid": 14617702,
             "tags": {
                 "brand": "GrandVision",
                 "brand:wikidata": "Q105644278",
+                "check_date": "2026-12-05",
                 "name": "GrandVision",
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "shop": "optician",
+                "website": "https://www.grandvision.it/",
                 "wheelchair": "yes"
             }
         },
         {
             "type": "node",
             "id": 11351377016,
-            "lat": 43.2874658,
-            "lon": 13.7349007,
-            "timestamp": "2025-10-08T20:20:41Z",
-            "version": 7,
-            "changeset": 173022166,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 43.2874665,
+            "lon": 13.7349332,
+            "timestamp": "2026-12-05T17:10:24Z",
+            "version": 9,
+            "changeset": 192892416,
+            "user": "\u0110uro Ji\u0159\u00ed",
+            "uid": 14617702,
             "tags": {
                 "addr:city": "Porto Sant'Elpidio",
                 "addr:housenumber": "41",
@@ -2747,6 +2731,7 @@
                 "addr:street": "Via Fratte",
                 "brand": "Tezenis",
                 "brand:wikidata": "Q28056374",
+                "check_date": "2026-12-05",
                 "clothes": "women;underwear;swimwear;men;children",
                 "name": "Tezenis",
                 "opening_hours": "Mo-Su 09:00-20:30",
@@ -2757,13 +2742,13 @@
         {
             "type": "node",
             "id": 11351377018,
-            "lat": 43.28759,
-            "lon": 13.7349675,
-            "timestamp": "2025-10-23T08:31:50Z",
-            "version": 6,
-            "changeset": 173661573,
-            "user": "btcitnet",
-            "uid": 22525435,
+            "lat": 43.2876304,
+            "lon": 13.7350804,
+            "timestamp": "2026-12-05T19:16:07Z",
+            "version": 9,
+            "changeset": 192894691,
+            "user": "\u0110uro Ji\u0159\u00ed",
+            "uid": 14617702,
             "tags": {
                 "addr:city": "Porto Sant'Elpidio",
                 "addr:housenumber": "41",
@@ -2771,9 +2756,11 @@
                 "addr:street": "Via Fratte",
                 "brand": "Kasanova",
                 "brand:wikidata": "Q116214505",
+                "check_date": "2026-12-05",
                 "name": "Kasanova",
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "shop": "houseware",
+                "website": "https://www.kasanova.com/it/",
                 "wheelchair": "yes"
             }
         },
@@ -2912,14 +2899,65 @@
         },
         {
             "type": "node",
+            "id": 11771770496,
+            "lat": 43.5300852,
+            "lon": 13.5193878,
+            "timestamp": "2026-10-23T14:26:24Z",
+            "version": 3,
+            "changeset": 190932418,
+            "user": "totera",
+            "uid": 123412,
+            "tags": {
+                "amenity": "fast_food",
+                "brand": "IKEA",
+                "brand:wikidata": "Q54078",
+                "check_date": "2026-10-23",
+                "cuisine": "swedish",
+                "indoor_seating": "yes",
+                "level": "2",
+                "name": "IKEA Restaurant",
+                "name:en": "IKEA Restaurant",
+                "outdoor_seating": "no",
+                "takeaway": "yes"
+            }
+        },
+        {
+            "type": "node",
+            "id": 11771770608,
+            "lat": 43.5298228,
+            "lon": 13.5193798,
+            "timestamp": "2026-11-03T14:53:33Z",
+            "version": 4,
+            "changeset": 191420897,
+            "user": "totera",
+            "uid": 123412,
+            "tags": {
+                "addr:street": "Via Terme dell'Aspio",
+                "amenity": "cafe",
+                "brand": "IKEA",
+                "brand:wikidata": "Q54078",
+                "check_date": "2026-11-02",
+                "cuisine": "coffee_shop",
+                "indoor_seating": "yes",
+                "level": "2",
+                "name": "IKEA Caf\u00e9",
+                "opening_hours": "10:00-20:00",
+                "operator": "Ikea Italia Retail s.r.l.",
+                "outdoor_seating": "no",
+                "ref:vatin": "IT02992760963",
+                "takeaway": "yes"
+            }
+        },
+        {
+            "type": "node",
             "id": 11843242870,
             "lat": 43.5529057,
             "lon": 13.5144481,
-            "timestamp": "2026-03-05T15:26:22Z",
-            "version": 3,
-            "changeset": 179401906,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-26T15:56:06Z",
+            "version": 4,
+            "changeset": 189595251,
+            "user": "Neonkaaaaa",
+            "uid": 9660877,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -2935,7 +2973,8 @@
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "phone": "+39 071 2868588",
                 "shop": "clothes",
-                "website": "https://www.intimissimi.com/it/negozi/marche/ancona/ancona_via_scataglini_6/8BEC.html"
+                "website": "https://www.intimissimi.com/it/negozi/marche/ancona/ancona_via_scataglini_6/8BEC.html",
+                "wheelchair": "limited"
             }
         },
         {
@@ -2943,11 +2982,11 @@
             "id": 11843242873,
             "lat": 43.5530125,
             "lon": 13.5145633,
-            "timestamp": "2026-03-05T15:26:19Z",
-            "version": 3,
-            "changeset": 179401906,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-26T15:56:06Z",
+            "version": 4,
+            "changeset": 189595251,
+            "user": "Neonkaaaaa",
+            "uid": 9660877,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -2962,7 +3001,8 @@
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "phone": "+39 071 2861416",
                 "shop": "cosmetics",
-                "website": "https://www.bottegaverde.com/it-it/storelocator/ancona/piane_baracola_an_cc_conero"
+                "website": "https://www.bottegaverde.com/it-it/storelocator/ancona/piane_baracola_an_cc_conero",
+                "wheelchair": "limited"
             }
         },
         {
@@ -2970,11 +3010,11 @@
             "id": 11843242874,
             "lat": 43.5529379,
             "lon": 13.5145593,
-            "timestamp": "2026-03-05T15:26:19Z",
-            "version": 3,
-            "changeset": 179401906,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-26T15:56:07Z",
+            "version": 4,
+            "changeset": 189595251,
+            "user": "Neonkaaaaa",
+            "uid": 9660877,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -2993,7 +3033,8 @@
                 "ref": "1051",
                 "ref:vatin": "IT10846700150",
                 "shop": "herbalist",
-                "website": "https://www.erbolario.com/it/puntivendita/dettagli/R80328884010"
+                "website": "https://www.erbolario.com/it/puntivendita/dettagli/R80328884010",
+                "wheelchair": "limited"
             }
         },
         {
@@ -3127,11 +3168,11 @@
             "id": 12188096237,
             "lat": 43.5537821,
             "lon": 13.5144657,
-            "timestamp": "2026-03-05T15:26:21Z",
-            "version": 4,
-            "changeset": 179401906,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-26T15:56:16Z",
+            "version": 5,
+            "changeset": 189595251,
+            "user": "Neonkaaaaa",
+            "uid": 9660877,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -3150,7 +3191,8 @@
                 "phone": "+39 071 9948922",
                 "ref:vatin": "IT00743020968",
                 "shop": "houseware",
-                "website": "https://www.kasanova.com/it/stores/kasanova-ancona-conero-via-franco-scataglini-6"
+                "website": "https://www.kasanova.com/it/stores/kasanova-ancona-conero-via-franco-scataglini-6",
+                "wheelchair": "limited"
             }
         },
         {
@@ -3201,11 +3243,11 @@
             "id": 12365153134,
             "lat": 43.5535164,
             "lon": 13.5146223,
-            "timestamp": "2026-03-05T15:26:20Z",
-            "version": 4,
-            "changeset": 179401906,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-26T15:56:17Z",
+            "version": 5,
+            "changeset": 189595251,
+            "user": "Neonkaaaaa",
+            "uid": 9660877,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -3221,7 +3263,8 @@
                 "phone": "+39 071 2868093",
                 "ref": "K115",
                 "shop": "optician",
-                "website": "https://www.grandvision.it/it-it/trova-negozi/negozio?storeNumber=K115"
+                "website": "https://www.grandvision.it/it-it/trova-negozi/negozio?storeNumber=K115",
+                "wheelchair": "limited"
             }
         },
         {
@@ -3229,11 +3272,11 @@
             "id": 12365182932,
             "lat": 43.5531507,
             "lon": 13.5143041,
-            "timestamp": "2026-03-05T15:26:21Z",
-            "version": 3,
-            "changeset": 179401906,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-26T15:56:08Z",
+            "version": 4,
+            "changeset": 189595251,
+            "user": "Neonkaaaaa",
+            "uid": 9660877,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -3249,7 +3292,8 @@
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "phone": "+39 071 2868777",
                 "shop": "clothes",
-                "website": "https://www.tezenis.com/it/negozi/marche/ancona/ancona_via_scataglini6_localit_pip_baraccola/T479.html"
+                "website": "https://www.tezenis.com/it/negozi/marche/ancona/ancona_via_scataglini6_localit_pip_baraccola/T479.html",
+                "wheelchair": "limited"
             }
         },
         {
@@ -3257,11 +3301,11 @@
             "id": 12365182940,
             "lat": 43.5525431,
             "lon": 13.5145381,
-            "timestamp": "2026-03-05T15:26:19Z",
-            "version": 3,
-            "changeset": 179401906,
-            "user": "totera",
-            "uid": 123412,
+            "timestamp": "2026-09-26T15:56:23Z",
+            "version": 4,
+            "changeset": 189595251,
+            "user": "Neonkaaaaa",
+            "uid": 9660877,
             "tags": {
                 "addr:city": "Ancona",
                 "addr:housenumber": "6",
@@ -3276,7 +3320,8 @@
                 "opening_hours": "Mo-Su 09:00-20:30",
                 "phone": "+39 071 4193015",
                 "shop": "clothes",
-                "website": "https://www.calzedonia.com/it/negozi/marche/ancona/ancona_via_scataglini_6/BQZ.html"
+                "website": "https://www.calzedonia.com/it/negozi/marche/ancona/ancona_via_scataglini_6/BQZ.html",
+                "wheelchair": "limited"
             }
         },
         {
@@ -3399,30 +3444,6 @@
                 "check_date": "2025-03-29",
                 "name": "Expert",
                 "shop": "electronics"
-            }
-        },
-        {
-            "type": "node",
-            "id": 12741748360,
-            "lat": 43.5224995,
-            "lon": 13.5246878,
-            "timestamp": "2026-01-02T17:26:33Z",
-            "version": 3,
-            "changeset": 176753556,
-            "user": "storti d",
-            "uid": 23662238,
-            "tags": {
-                "addr:city": "Camerano",
-                "addr:housenumber": "17",
-                "addr:postcode": "60021",
-                "addr:street": "Via del Campo D'Aviazione",
-                "brand": "Mondadori",
-                "brand:wikidata": "Q85355",
-                "check_date": "2026-01-02",
-                "check_date:opening_hours": "2026-01-02",
-                "name": "Mondadori",
-                "opening_hours": "Mo-Su 09:00-20:00",
-                "shop": "books"
             }
         },
         {
@@ -3561,9 +3582,9 @@
             "id": 13627136319,
             "lat": 43.237552,
             "lon": 13.6895097,
-            "timestamp": "2026-03-09T00:54:02Z",
-            "version": 4,
-            "changeset": 179555959,
+            "timestamp": "2026-10-13T06:34:49Z",
+            "version": 5,
+            "changeset": 190434808,
             "user": "Comino",
             "uid": 6794624,
             "tags": {
@@ -3572,7 +3593,7 @@
                 "addr:postcode": "63811",
                 "addr:street": "Via Lazio",
                 "check_date": "2026-03-09",
-                "check_date:currency:XBT": "2026-03-09",
+                "check_date:currency:XBT": "2026-10-13",
                 "contact:facebook": "cristhalia.shoes",
                 "contact:instagram": "cristhalia_official_outlet",
                 "currency:XBT": "yes",
@@ -3592,16 +3613,17 @@
         {
             "type": "node",
             "id": 13652384748,
-            "lat": 43.5119554,
-            "lon": 13.5272917,
-            "timestamp": "2026-03-16T13:30:40Z",
-            "version": 1,
-            "changeset": 179952150,
-            "user": "Emabarto",
-            "uid": 10142223,
+            "lat": 43.5117669,
+            "lon": 13.5285067,
+            "timestamp": "2026-07-06T14:33:32Z",
+            "version": 2,
+            "changeset": 185203246,
+            "user": "totera",
+            "uid": 123412,
             "tags": {
                 "brand": "Chicco",
                 "brand:wikidata": "Q27897515",
+                "check_date": "2026-07-06",
                 "name": "Chicco",
                 "shop": "baby_goods"
             }
@@ -3643,6 +3665,93 @@
                 "check_date": "2026-03-23",
                 "name": "Unieuro",
                 "shop": "electronics"
+            }
+        },
+        {
+            "type": "node",
+            "id": 13986928044,
+            "lat": 43.2702428,
+            "lon": 13.7516103,
+            "timestamp": "2026-07-23T10:08:28Z",
+            "version": 2,
+            "changeset": 186224601,
+            "user": "mueschel",
+            "uid": 616774,
+            "tags": {
+                "addr:city": "Porto Sant'Elpidio",
+                "addr:housenumber": "133",
+                "addr:postcode": "63821",
+                "addr:province": "FM",
+                "addr:street": "Via Trentino",
+                "contact:email": "capellienails@gmail.com",
+                "contact:facebook": "capellinails.prodottiaccessori",
+                "contact:phone": "+39 348 079 4799",
+                "currency:XBT": "yes",
+                "name": "Beauty World",
+                "official_name": "Beauty World di Calzolari Alberto",
+                "shop": "beauty_supply"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14078672815,
+            "lat": 43.7154721,
+            "lon": 13.217884,
+            "timestamp": "2026-08-07T13:57:45Z",
+            "version": 1,
+            "changeset": 187088838,
+            "user": "totera",
+            "uid": 123412,
+            "tags": {
+                "addr:housenumber": "12",
+                "addr:street": "Corso Due Giugno",
+                "brand": "L'Erbolario",
+                "brand:wikidata": "Q116304294",
+                "check_date": "2026-08-07",
+                "name": "L'Erbolario",
+                "operator": "Assenzio S.n.c.",
+                "phone": "+39 071 7929639",
+                "ref": "2039",
+                "ref:vatin": "IT02303860429",
+                "shop": "herbalist"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14312886785,
+            "lat": 43.5296484,
+            "lon": 13.519101,
+            "timestamp": "2026-10-23T14:26:24Z",
+            "version": 1,
+            "changeset": 190932418,
+            "user": "totera",
+            "uid": 123412,
+            "tags": {
+                "brand": "IKEA",
+                "brand:wikidata": "Q54078",
+                "check_date": "2026-10-23",
+                "leisure": "indoor_play",
+                "level": "1",
+                "name": "Sm\u00e5land"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14312886787,
+            "lat": 43.5299036,
+            "lon": 13.519565,
+            "timestamp": "2026-10-23T14:26:24Z",
+            "version": 1,
+            "changeset": 190932418,
+            "user": "totera",
+            "uid": 123412,
+            "tags": {
+                "brand": "IKEA",
+                "brand:wikidata": "Q54078",
+                "check_date": "2026-10-23",
+                "level": "1",
+                "name": "IKEA Swedish Food Market",
+                "shop": "convenience"
             }
         },
         {
@@ -3720,11 +3829,11 @@
         {
             "type": "way",
             "id": 60738957,
-            "timestamp": "2026-05-07T10:25:34Z",
-            "version": 11,
-            "changeset": 182331687,
-            "user": "jeawrong",
-            "uid": 179966,
+            "timestamp": "2026-11-03T14:53:33Z",
+            "version": 12,
+            "changeset": 191420897,
+            "user": "totera",
+            "uid": 123412,
             "nodes": [
                 1364270438,
                 484013707,
@@ -3754,13 +3863,14 @@
                 "building": "yes",
                 "building:colour": "blue",
                 "building:levels": "2",
-                "check_date": "2025-08-10",
+                "check_date": "2026-11-02",
                 "name": "IKEA",
-                "opening_hours": "09:30-20:00",
+                "opening_hours": "Mo-Fr 10:00-19:30; Sa-Su 10:00-20:00",
                 "operator": "Ikea Italia Retail s.r.l.",
                 "payment:cash": "yes",
                 "payment:credit_cards": "yes",
                 "payment:visa": "yes",
+                "ref": "457",
                 "ref:vatin": "IT02992760963",
                 "shop": "furniture",
                 "website": "https://www.ikea.com/it/it/stores/ancona/",
@@ -3887,30 +3997,6 @@
         },
         {
             "type": "way",
-            "id": 243868326,
-            "timestamp": "2022-04-16T06:42:43Z",
-            "version": 21,
-            "changeset": 119772689,
-            "user": "\u0110uro Ji\u0159\u00ed",
-            "uid": 14617702,
-            "nodes": [
-                2512255167,
-                2512255168,
-                2512255169,
-                2512255170,
-                2512255167
-            ],
-            "tags": {
-                "addr:milestone": "264.431",
-                "brand:wikidata": "Q706793",
-                "brand:wikipedia": "en:Tamoil",
-                "building": "roof",
-                "ref:mise": "35544",
-                "smoking": "no"
-            }
-        },
-        {
-            "type": "way",
             "id": 299485107,
             "timestamp": "2024-05-14T19:00:41Z",
             "version": 10,
@@ -3940,6 +4026,40 @@
                 "name": "Tamoil",
                 "operator": "B.T. S.N.C. di Bartolucci Nazzareno ed Eredi Tonti Pietro",
                 "ref:mise": "57824"
+            }
+        },
+        {
+            "type": "way",
+            "id": 304741073,
+            "timestamp": "2026-06-18T07:20:49Z",
+            "version": 5,
+            "changeset": 184257405,
+            "user": "f_gonella",
+            "uid": 8716397,
+            "nodes": [
+                3093340050,
+                13949194229,
+                3093340035,
+                3093340036,
+                3093340052,
+                3093340051,
+                3093340050
+            ],
+            "tags": {
+                "addr:city": "Corridonia",
+                "addr:milestone": "15.838",
+                "addr:postcode": "62014",
+                "addr:street": "Strada Provinciale 485 Civitanova Marche-Macerata",
+                "amenity": "fuel",
+                "brand": "Tamoil",
+                "brand:wikidata": "Q706793",
+                "fuel:diesel": "yes",
+                "fuel:octane_95": "yes",
+                "name": "Tamoil",
+                "opening_hours": "24/7",
+                "operator": "Pad Multienergy S.P.A",
+                "ref:mise": "52135",
+                "shop": "no"
             }
         },
         {
@@ -4253,11 +4373,11 @@
         {
             "type": "way",
             "id": 359617019,
-            "timestamp": "2022-10-05T18:57:06Z",
-            "version": 3,
-            "changeset": 127062882,
-            "user": "paulbrunner",
-            "uid": 15541433,
+            "timestamp": "2026-07-29T13:49:24Z",
+            "version": 5,
+            "changeset": 186586325,
+            "user": "Light3r26",
+            "uid": 23670258,
             "nodes": [
                 3642920163,
                 3642920164,
@@ -4270,12 +4390,19 @@
                 3642920163
             ],
             "tags": {
+                "addr:housenumber": "203",
+                "addr:street": "Via Raffaello Sanzio",
                 "brand": "Conad",
                 "brand:wikidata": "Q639075",
                 "brand:wikipedia": "it:Conad",
                 "building": "yes",
+                "check_date": "2026-07-29",
+                "level": "0",
                 "name": "Conad",
-                "shop": "supermarket"
+                "opening_hours": "Mo-Sa 07:30-20:30; Su 08:30-13:00",
+                "phone": "+39 071 792 5963",
+                "shop": "supermarket",
+                "website": "https://www.conad.it/ricerca-negozi/conad-city-via-raffaello-sanzio-203-60019-senigallia--003517"
             }
         },
         {
@@ -4340,6 +4467,39 @@
                 "name": "Tamoil",
                 "operator": "Fermana Carburanti S.R.L.",
                 "ref:mise": "30467"
+            }
+        },
+        {
+            "type": "way",
+            "id": 609153679,
+            "timestamp": "2026-05-27T09:08:02Z",
+            "version": 8,
+            "changeset": 183245024,
+            "user": "f_gonella",
+            "uid": 8716397,
+            "nodes": [
+                5769875624,
+                5769875625,
+                7120072379,
+                7120072380,
+                5769875626,
+                5769875627,
+                5769875624
+            ],
+            "tags": {
+                "addr:city": "Montecosaro",
+                "addr:postcode": "62010",
+                "addr:street": "Via della Maggiola",
+                "amenity": "fuel",
+                "brand": "Tamoil",
+                "brand:wikidata": "Q706793",
+                "compressed_air": "yes",
+                "fuel:diesel": "yes",
+                "fuel:octane_95": "yes",
+                "name": "Tamoil",
+                "nohousenumber": "yes",
+                "operator": "T.D.M. S.R.L.",
+                "ref:mise": "24084"
             }
         },
         {
@@ -4446,11 +4606,11 @@
         {
             "type": "way",
             "id": 1207229689,
-            "timestamp": "2025-09-28T13:20:20Z",
-            "version": 7,
-            "changeset": 172565555,
-            "user": "jeawrong",
-            "uid": 179966,
+            "timestamp": "2026-07-13T15:32:01Z",
+            "version": 8,
+            "changeset": 185661008,
+            "user": "f_gonella",
+            "uid": 8716397,
             "nodes": [
                 11186257655,
                 11186257656,
@@ -4463,6 +4623,7 @@
                 11186257753,
                 11186258050,
                 9362270829,
+                11188443837,
                 9001964282,
                 11186257739,
                 11186257655
@@ -4588,9 +4749,9 @@
         {
             "type": "way",
             "id": 1207229792,
-            "timestamp": "2025-09-28T13:03:57Z",
-            "version": 4,
-            "changeset": 172565555,
+            "timestamp": "2026-11-02T15:14:43Z",
+            "version": 5,
+            "changeset": 191372434,
             "user": "jeawrong",
             "uid": 179966,
             "nodes": [
@@ -4604,6 +4765,7 @@
             "tags": {
                 "brand": "Calzedonia",
                 "brand:wikidata": "Q1027874",
+                "check_date:opening_hours": "2026-11-02",
                 "indoor": "room",
                 "level": "0",
                 "name": "Calzedonia",

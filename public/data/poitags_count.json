@@ -3,14 +3,14 @@
         {
             "Unnamed: 0": 0,
             "amenity": "fuel",
-            "count": 1804,
-            "max_timestamp": "2026-12-02T08:58:24Z"
+            "count": 1798,
+            "max_timestamp": "2026-12-18T15:28:40Z"
         },
         {
             "Unnamed: 0": 1,
             "amenity": "restaurant",
             "count": 108,
-            "max_timestamp": "2026-11-28T13:36:26Z"
+            "max_timestamp": "2026-12-11T21:19:16Z"
         },
         {
             "Unnamed: 0": 2,
@@ -20,15 +20,15 @@
         },
         {
             "Unnamed: 0": 3,
-            "amenity": "bar",
-            "count": 42,
-            "max_timestamp": "2026-11-24T01:09:30Z"
-        },
-        {
-            "Unnamed: 0": 4,
             "amenity": "fast_food",
             "count": 42,
             "max_timestamp": "2026-12-02T14:28:30Z"
+        },
+        {
+            "Unnamed: 0": 4,
+            "amenity": "bar",
+            "count": 40,
+            "max_timestamp": "2026-11-24T01:09:30Z"
         },
         {
             "Unnamed: 0": 5,
@@ -40,7 +40,7 @@
             "Unnamed: 0": 6,
             "amenity": "pub",
             "count": 17,
-            "max_timestamp": "2026-11-24T01:00:20Z"
+            "max_timestamp": "2026-12-16T08:30:31Z"
         },
         {
             "Unnamed: 0": 7,
@@ -70,7 +70,7 @@
             "Unnamed: 0": 11,
             "amenity": "parcel_locker",
             "count": 6,
-            "max_timestamp": "2026-09-16T16:52:39Z"
+            "max_timestamp": "2026-12-08T22:53:05Z"
         },
         {
             "Unnamed: 0": 12,
@@ -263,74 +263,74 @@
         {
             "Unnamed: 0": 0,
             "shop": "supermarket",
-            "count": 2413,
-            "max_timestamp": "2026-12-02T16:56:36Z"
+            "count": 2417,
+            "max_timestamp": "2026-12-18T18:58:57Z"
         },
         {
             "Unnamed: 0": 1,
             "shop": "clothes",
-            "count": 1917,
-            "max_timestamp": "2026-12-02T17:50:39Z"
+            "count": 1920,
+            "max_timestamp": "2026-12-18T16:30:12Z"
         },
         {
             "Unnamed: 0": 2,
             "shop": "electronics",
-            "count": 693,
-            "max_timestamp": "2026-12-01T19:01:16Z"
+            "count": 696,
+            "max_timestamp": "2026-12-18T15:27:08Z"
         },
         {
             "Unnamed: 0": 3,
             "shop": "books",
-            "count": 339,
-            "max_timestamp": "2026-11-21T05:51:35Z"
+            "count": 345,
+            "max_timestamp": "2026-12-18T08:55:57Z"
         },
         {
             "Unnamed: 0": 4,
             "shop": "optician",
-            "count": 247,
-            "max_timestamp": "2026-12-02T17:01:36Z"
+            "count": 249,
+            "max_timestamp": "2026-12-14T22:04:23Z"
         },
         {
             "Unnamed: 0": 5,
-            "shop": "houseware",
-            "count": 231,
-            "max_timestamp": "2026-12-02T11:07:16Z"
+            "shop": "shoes",
+            "count": 233,
+            "max_timestamp": "2026-12-15T14:10:19Z"
         },
         {
             "Unnamed: 0": 6,
-            "shop": "shoes",
-            "count": 229,
-            "max_timestamp": "2026-12-02T17:24:46Z"
+            "shop": "houseware",
+            "count": 232,
+            "max_timestamp": "2026-12-17T20:31:29Z"
         },
         {
             "Unnamed: 0": 7,
             "shop": "department_store",
-            "count": 155,
-            "max_timestamp": "2026-11-25T09:57:34Z"
+            "count": 156,
+            "max_timestamp": "2026-12-17T20:26:07Z"
         },
         {
             "Unnamed: 0": 8,
             "shop": "sports",
-            "count": 144,
-            "max_timestamp": "2026-12-02T17:45:32Z"
+            "count": 145,
+            "max_timestamp": "2026-12-18T15:42:15Z"
         },
         {
             "Unnamed: 0": 9,
             "shop": "cosmetics",
-            "count": 140,
-            "max_timestamp": "2026-11-21T05:50:56Z"
+            "count": 139,
+            "max_timestamp": "2026-12-18T16:30:20Z"
         },
         {
             "Unnamed: 0": 10,
-            "shop": "convenience",
-            "count": 87,
-            "max_timestamp": "2026-10-23T14:26:24Z"
+            "shop": "herbalist",
+            "count": 107,
+            "max_timestamp": "2026-12-18T16:30:42Z"
         },
         {
             "Unnamed: 0": 11,
-            "shop": "herbalist",
+            "shop": "convenience",
             "count": 87,
-            "max_timestamp": "2026-12-02T17:19:20Z"
+            "max_timestamp": "2026-10-23T14:26:24Z"
         },
         {
             "Unnamed: 0": 12,
@@ -366,7 +366,7 @@
             "Unnamed: 0": 17,
             "shop": "doityourself",
             "count": 16,
-            "max_timestamp": "2026-03-13T11:29:32Z"
+            "max_timestamp": "2026-12-16T12:13:32Z"
         },
         {
             "Unnamed: 0": 18,
@@ -400,9 +400,9 @@
         },
         {
             "Unnamed: 0": 23,
-            "shop": "bakery",
+            "shop": "butcher",
             "count": 7,
-            "max_timestamp": "2026-07-06T09:15:37Z"
+            "max_timestamp": "2026-10-23T10:43:39Z"
         },
         {
             "Unnamed: 0": 24,
@@ -412,9 +412,9 @@
         },
         {
             "Unnamed: 0": 25,
-            "shop": "butcher",
+            "shop": "bakery",
             "count": 7,
-            "max_timestamp": "2026-10-23T10:43:39Z"
+            "max_timestamp": "2026-07-06T09:15:37Z"
         },
         {
             "Unnamed: 0": 26,
@@ -424,9 +424,9 @@
         },
         {
             "Unnamed: 0": 27,
-            "shop": "motorcycle",
+            "shop": "pet",
             "count": 5,
-            "max_timestamp": "2026-09-17T14:23:03Z"
+            "max_timestamp": "2025-12-24T08:52:16Z"
         },
         {
             "Unnamed: 0": 28,
@@ -442,9 +442,9 @@
         },
         {
             "Unnamed: 0": 30,
-            "shop": "pet",
+            "shop": "motorcycle",
             "count": 5,
-            "max_timestamp": "2025-12-24T08:52:16Z"
+            "max_timestamp": "2026-09-17T14:23:03Z"
         },
         {
             "Unnamed: 0": 31,
@@ -454,33 +454,33 @@
         },
         {
             "Unnamed: 0": 32,
-            "shop": "tattoo",
-            "count": 4,
-            "max_timestamp": "2026-11-02T20:14:40Z"
-        },
-        {
-            "Unnamed: 0": 33,
-            "shop": "tyres",
-            "count": 4,
-            "max_timestamp": "2025-10-10T12:58:29Z"
-        },
-        {
-            "Unnamed: 0": 34,
-            "shop": "kiosk",
-            "count": 4,
-            "max_timestamp": "2025-10-22T18:22:19Z"
-        },
-        {
-            "Unnamed: 0": 35,
             "shop": "cannabis",
             "count": 4,
             "max_timestamp": "2025-11-12T03:43:40Z"
         },
         {
-            "Unnamed: 0": 36,
+            "Unnamed: 0": 33,
+            "shop": "kiosk",
+            "count": 4,
+            "max_timestamp": "2025-10-22T18:22:19Z"
+        },
+        {
+            "Unnamed: 0": 34,
             "shop": "florist",
             "count": 4,
             "max_timestamp": "2026-01-05T19:38:01Z"
+        },
+        {
+            "Unnamed: 0": 35,
+            "shop": "tattoo",
+            "count": 4,
+            "max_timestamp": "2026-11-02T20:14:40Z"
+        },
+        {
+            "Unnamed: 0": 36,
+            "shop": "tyres",
+            "count": 4,
+            "max_timestamp": "2025-10-10T12:58:29Z"
         },
         {
             "Unnamed: 0": 37,
@@ -490,99 +490,99 @@
         },
         {
             "Unnamed: 0": 38,
-            "shop": "coffee",
-            "count": 3,
-            "max_timestamp": "2026-06-27T20:20:31Z"
-        },
-        {
-            "Unnamed: 0": 39,
             "shop": "no",
             "count": 3,
             "max_timestamp": "2026-06-18T07:20:49Z"
         },
         {
-            "Unnamed: 0": 40,
-            "shop": "appliance",
-            "count": 3,
-            "max_timestamp": "2026-03-24T02:11:55Z"
-        },
-        {
-            "Unnamed: 0": 41,
+            "Unnamed: 0": 39,
             "shop": "greengrocer",
             "count": 3,
             "max_timestamp": "2026-09-25T16:02:40Z"
         },
         {
-            "Unnamed: 0": 42,
+            "Unnamed: 0": 40,
             "shop": "food",
             "count": 3,
             "max_timestamp": "2025-11-11T07:05:49Z"
         },
         {
+            "Unnamed: 0": 41,
+            "shop": "coffee",
+            "count": 3,
+            "max_timestamp": "2026-06-27T20:20:31Z"
+        },
+        {
+            "Unnamed: 0": 42,
+            "shop": "appliance",
+            "count": 3,
+            "max_timestamp": "2026-03-24T02:11:55Z"
+        },
+        {
             "Unnamed: 0": 43,
-            "shop": "mobile_phone",
-            "count": 2,
-            "max_timestamp": "2024-07-06T06:47:41Z"
-        },
-        {
-            "Unnamed: 0": 44,
-            "shop": "massage",
-            "count": 2,
-            "max_timestamp": "2026-08-21T20:11:19Z"
-        },
-        {
-            "Unnamed: 0": 45,
             "shop": "stationery",
             "count": 2,
             "max_timestamp": "2025-05-14T05:11:32Z"
         },
         {
-            "Unnamed: 0": 46,
-            "shop": "variety_store",
-            "count": 2,
-            "max_timestamp": "2025-10-06T11:43:46Z"
-        },
-        {
-            "Unnamed: 0": 47,
-            "shop": "perfumery",
-            "count": 2,
-            "max_timestamp": "2026-10-25T16:51:38Z"
-        },
-        {
-            "Unnamed: 0": 48,
-            "shop": "repair",
-            "count": 2,
-            "max_timestamp": "2026-10-11T19:53:15Z"
-        },
-        {
-            "Unnamed: 0": 49,
-            "shop": "pet_grooming",
-            "count": 2,
-            "max_timestamp": "2025-12-22T16:59:24Z"
-        },
-        {
-            "Unnamed: 0": 50,
+            "Unnamed: 0": 44,
             "shop": "health_food",
             "count": 2,
             "max_timestamp": "2025-02-03T10:16:25Z"
         },
         {
-            "Unnamed: 0": 51,
+            "Unnamed: 0": 45,
+            "shop": "mobile_phone",
+            "count": 2,
+            "max_timestamp": "2024-07-06T06:47:41Z"
+        },
+        {
+            "Unnamed: 0": 46,
+            "shop": "perfumery",
+            "count": 2,
+            "max_timestamp": "2026-10-25T16:51:38Z"
+        },
+        {
+            "Unnamed: 0": 47,
+            "shop": "variety_store",
+            "count": 2,
+            "max_timestamp": "2025-10-06T11:43:46Z"
+        },
+        {
+            "Unnamed: 0": 48,
+            "shop": "massage",
+            "count": 2,
+            "max_timestamp": "2026-08-21T20:11:19Z"
+        },
+        {
+            "Unnamed: 0": 49,
+            "shop": "repair",
+            "count": 2,
+            "max_timestamp": "2026-10-11T19:53:15Z"
+        },
+        {
+            "Unnamed: 0": 50,
             "shop": "fashion_accessories",
             "count": 2,
             "max_timestamp": "2025-10-05T16:16:28Z"
         },
         {
-            "Unnamed: 0": 52,
-            "shop": "newsagent",
+            "Unnamed: 0": 51,
+            "shop": "pet_grooming",
             "count": 2,
-            "max_timestamp": "2026-11-24T01:09:30Z"
+            "max_timestamp": "2025-12-22T16:59:24Z"
+        },
+        {
+            "Unnamed: 0": 52,
+            "shop": "second_hand",
+            "count": 2,
+            "max_timestamp": "2026-02-06T14:32:16Z"
         },
         {
             "Unnamed: 0": 53,
-            "shop": "medical_supply",
+            "shop": "leather",
             "count": 2,
-            "max_timestamp": "2024-07-06T08:47:30Z"
+            "max_timestamp": "2026-12-12T18:40:04Z"
         },
         {
             "Unnamed: 0": 54,
@@ -598,21 +598,21 @@
         },
         {
             "Unnamed: 0": 56,
-            "shop": "gold_buyer",
+            "shop": "newsagent",
             "count": 2,
-            "max_timestamp": "2024-11-10T20:23:00Z"
+            "max_timestamp": "2026-11-24T01:09:30Z"
         },
         {
             "Unnamed: 0": 57,
-            "shop": "second_hand",
+            "shop": "medical_supply",
             "count": 2,
-            "max_timestamp": "2026-02-06T14:32:16Z"
+            "max_timestamp": "2024-07-06T08:47:30Z"
         },
         {
             "Unnamed: 0": 58,
-            "shop": "cheese",
+            "shop": "mall",
             "count": 1,
-            "max_timestamp": "2025-12-26T11:48:59Z"
+            "max_timestamp": "2025-09-29T09:26:16Z"
         },
         {
             "Unnamed: 0": 59,
@@ -622,45 +622,45 @@
         },
         {
             "Unnamed: 0": 60,
+            "shop": "honey",
+            "count": 1,
+            "max_timestamp": "2025-05-29T16:47:26Z"
+        },
+        {
+            "Unnamed: 0": 61,
+            "shop": "cheese",
+            "count": 1,
+            "max_timestamp": "2025-12-26T11:48:59Z"
+        },
+        {
+            "Unnamed: 0": 62,
             "shop": "funeral_directors",
             "count": 1,
             "max_timestamp": "2024-02-25T20:52:55Z"
         },
         {
-            "Unnamed: 0": 61,
+            "Unnamed: 0": 63,
             "shop": "paint",
             "count": 1,
             "max_timestamp": "2024-11-06T14:02:19Z"
         },
         {
-            "Unnamed: 0": 62,
+            "Unnamed: 0": 64,
             "shop": "printer_ink",
             "count": 1,
             "max_timestamp": "2026-10-09T16:49:18Z"
         },
         {
-            "Unnamed: 0": 63,
+            "Unnamed: 0": 65,
             "shop": "art",
             "count": 1,
             "max_timestamp": "2025-07-15T08:54:11Z"
         },
         {
-            "Unnamed: 0": 64,
-            "shop": "mall",
-            "count": 1,
-            "max_timestamp": "2025-09-29T09:26:16Z"
-        },
-        {
-            "Unnamed: 0": 65,
+            "Unnamed: 0": 66,
             "shop": "games",
             "count": 1,
             "max_timestamp": "2026-03-20T19:23:51Z"
-        },
-        {
-            "Unnamed: 0": 66,
-            "shop": "kitchen",
-            "count": 1,
-            "max_timestamp": "2025-10-05T07:49:16Z"
         },
         {
             "Unnamed: 0": 67,
@@ -670,57 +670,57 @@
         },
         {
             "Unnamed: 0": 68,
-            "shop": "honey",
-            "count": 1,
-            "max_timestamp": "2025-05-29T16:47:26Z"
-        },
-        {
-            "Unnamed: 0": 69,
             "shop": "tools",
             "count": 1,
             "max_timestamp": "2025-11-11T21:14:13Z"
         },
         {
-            "Unnamed: 0": 70,
+            "Unnamed: 0": 69,
             "shop": "rental",
             "count": 1,
             "max_timestamp": "2025-08-08T15:23:49Z"
         },
         {
-            "Unnamed: 0": 71,
-            "shop": "tailor",
-            "count": 1,
-            "max_timestamp": "2026-08-21T11:53:10Z"
-        },
-        {
-            "Unnamed: 0": 72,
+            "Unnamed: 0": 70,
             "shop": "seafood",
             "count": 1,
             "max_timestamp": "2026-11-24T01:00:20Z"
         },
         {
-            "Unnamed: 0": 73,
+            "Unnamed: 0": 71,
+            "shop": "kitchen",
+            "count": 1,
+            "max_timestamp": "2025-10-05T07:49:16Z"
+        },
+        {
+            "Unnamed: 0": 72,
             "shop": "e-cigarette",
             "count": 1,
             "max_timestamp": "2025-05-17T19:58:04Z"
         },
         {
-            "Unnamed: 0": 74,
+            "Unnamed: 0": 73,
             "shop": "gas",
             "count": 1,
             "max_timestamp": "2025-03-03T10:06:09Z"
         },
         {
-            "Unnamed: 0": 75,
-            "shop": "leather",
-            "count": 1,
-            "max_timestamp": "2025-03-01T17:47:03Z"
-        },
-        {
-            "Unnamed: 0": 76,
+            "Unnamed: 0": 74,
             "shop": "car_parts",
             "count": 1,
             "max_timestamp": "2025-02-18T12:47:48Z"
+        },
+        {
+            "Unnamed: 0": 75,
+            "shop": "tailor",
+            "count": 1,
+            "max_timestamp": "2026-08-21T11:53:10Z"
+        },
+        {
+            "Unnamed: 0": 76,
+            "shop": "safety_equipment",
+            "count": 1,
+            "max_timestamp": "2026-03-18T14:48:22Z"
         },
         {
             "Unnamed: 0": 77,
@@ -730,15 +730,15 @@
         },
         {
             "Unnamed: 0": 78,
-            "shop": "safety_equipment",
-            "count": 1,
-            "max_timestamp": "2026-03-18T14:48:22Z"
-        },
-        {
-            "Unnamed: 0": 79,
             "shop": "interior_decoration",
             "count": 1,
             "max_timestamp": "2023-05-03T14:14:09Z"
+        },
+        {
+            "Unnamed: 0": 79,
+            "shop": "musical_instrument",
+            "count": 1,
+            "max_timestamp": "2025-11-12T03:43:40Z"
         },
         {
             "Unnamed: 0": 80,
@@ -810,7 +810,7 @@
             "Unnamed: 0": 91,
             "shop": "equipment_rental",
             "count": 1,
-            "max_timestamp": "2023-07-07T17:53:06Z"
+            "max_timestamp": "2026-12-03T17:44:22Z"
         },
         {
             "Unnamed: 0": 92,
@@ -820,63 +820,63 @@
         },
         {
             "Unnamed: 0": 93,
+            "shop": "gold_buyer",
+            "count": 1,
+            "max_timestamp": "2024-11-10T20:23:00Z"
+        },
+        {
+            "Unnamed: 0": 94,
             "shop": "atm_crypto",
             "count": 1,
             "max_timestamp": "2025-02-25T02:20:09Z"
         },
         {
-            "Unnamed: 0": 94,
+            "Unnamed: 0": 95,
             "shop": "caravan",
             "count": 1,
             "max_timestamp": "2024-12-20T13:46:07Z"
         },
         {
-            "Unnamed: 0": 95,
+            "Unnamed: 0": 96,
             "shop": "photo",
             "count": 1,
             "max_timestamp": "2024-11-23T17:30:03Z"
         },
         {
-            "Unnamed: 0": 96,
+            "Unnamed: 0": 97,
             "shop": "bag",
             "count": 1,
             "max_timestamp": "2023-02-09T10:57:50Z"
         },
         {
-            "Unnamed: 0": 97,
+            "Unnamed: 0": 98,
             "shop": "boutique",
             "count": 1,
             "max_timestamp": "2025-09-29T07:26:25Z"
         },
         {
-            "Unnamed: 0": 98,
+            "Unnamed: 0": 99,
             "shop": "telecommunication",
             "count": 1,
             "max_timestamp": "2024-02-09T23:50:22Z"
         },
         {
-            "Unnamed: 0": 99,
+            "Unnamed: 0": 100,
             "shop": "industrial_supplies",
             "count": 1,
             "max_timestamp": "2025-03-26T13:38:21Z"
         },
         {
-            "Unnamed: 0": 100,
+            "Unnamed: 0": 101,
             "shop": "party",
             "count": 1,
             "max_timestamp": "2024-02-19T04:30:18Z"
         },
         {
-            "Unnamed: 0": 101,
+            "Unnamed: 0": 102,
             "shop": "doors",
             "count": 1,
             "max_timestamp": "2024-09-24T12:53:07Z"
-        },
-        {
-            "Unnamed: 0": 102,
-            "shop": "musical_instrument",
-            "count": 1,
-            "max_timestamp": "2025-11-12T03:43:40Z"
         },
         {
             "Unnamed: 0": 103,
@@ -890,13 +890,13 @@
             "Unnamed: 0": 0,
             "cuisine": "pizza",
             "count": 42,
-            "max_timestamp": "2026-11-24T01:13:09Z"
+            "max_timestamp": "2026-12-11T21:19:16Z"
         },
         {
             "Unnamed: 0": 1,
             "cuisine": "italian",
             "count": 41,
-            "max_timestamp": "2026-12-02T14:28:30Z"
+            "max_timestamp": "2026-12-11T21:19:16Z"
         },
         {
             "Unnamed: 0": 2,
@@ -1137,7 +1137,7 @@
         {
             "Unnamed: 0": 4,
             "office": "consulting",
-            "count": 11,
+            "count": 10,
             "max_timestamp": "2026-10-19T07:20:00Z"
         },
         {
@@ -1314,7 +1314,7 @@
             "Unnamed: 0": 1,
             "tourism": "hotel",
             "count": 34,
-            "max_timestamp": "2026-12-01T08:05:55Z"
+            "max_timestamp": "2026-12-07T11:19:14Z"
         },
         {
             "Unnamed: 0": 2,
@@ -1370,7 +1370,7 @@
             "Unnamed: 0": 0,
             "craft": "photographer",
             "count": 8,
-            "max_timestamp": "2026-10-26T08:50:00Z"
+            "max_timestamp": "2026-12-03T20:35:41Z"
         },
         {
             "Unnamed: 0": 1,
@@ -1503,8 +1503,8 @@
         {
             "Unnamed: 0": 2,
             "healthcare": "physiotherapist",
-            "count": 9,
-            "max_timestamp": "2026-10-11T19:53:15Z"
+            "count": 10,
+            "max_timestamp": "2026-12-06T19:48:15Z"
         },
         {
             "Unnamed: 0": 3,
@@ -1688,7 +1688,7 @@
             "Unnamed: 0": 13,
             "sport": "multi",
             "count": 3,
-            "max_timestamp": "2025-11-23T20:17:27Z"
+            "max_timestamp": "2026-12-18T15:42:15Z"
         },
         {
             "Unnamed: 0": 14,
